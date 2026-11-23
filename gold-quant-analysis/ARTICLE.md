@@ -4,7 +4,7 @@
 
 Gold has been the asset everyone wanted to talk about this year. It ran from roughly $1,200 an ounce in late 2016 to somewhere above $5,000 at the start of 2026, then gave back about a third of that in a few months. I wanted to know two things. First, what that ride actually looked like statistically, beyond the headlines. Second, whether the simple systematic rules people always recommend for commodities (trend filters, momentum, vol targeting) would have made the experience better.
 
-Short answer: they made it calmer, not richer. The longer answer is more interesting.
+Short answer: they made it calmer, not richer. One of them, volatility targeting, did come out ahead on a risk-adjusted basis. The longer answer is more interesting.
 
 ## Setup
 
@@ -31,21 +31,21 @@ The yearly bars make the asymmetry obvious. Most years are small, a few are enor
 
 ## Fat tails, and they lean left
 
-Daily returns are clearly not normal. The histogram is tall and narrow in the middle with thicker tails than the red normal curve, and the QQ-plot bends away from the line at both ends. The left end bends harder. The worst day in the sample is a drop of around 11%, which under a normal model with gold's typical daily vol is basically something that shouldn't happen in the lifetime of the universe.
+Daily returns are clearly not normal. Skew is −0.58 and excess kurtosis is 7.3, so the distribution is peaked in the middle, fat in the tails and leans left. You can see it in the histogram against the red normal curve, and in the QQ-plot, which bends away from the line at both ends and harder on the left. The worst day in the sample is a drop of around 11%, which under a normal model with gold's typical daily vol basically shouldn't happen in the lifetime of the universe.
 
-The practical takeaway is that a VaR number from a normal assumption would have understated gold's downside, especially in the last year. The volatility panel shows why: realized vol sat around 10–15% for most of the decade, jumped to the mid-40s in March 2020, and spiked to roughly 55% in early 2026. The GARCH(1,1) estimate tracks those spikes closely and decays back slowly, which is the usual volatility clustering story. Calm days follow calm days, wild days follow wild days.
+The practical takeaway is that a normal-distribution VaR would have understated gold's downside. The historical 95% one-day VaR is −1.7%, but the average loss on days beyond that cutoff is −2.6%. The volatility panel shows where the fat tails come from: realized vol sat around 10–15% for most of the decade, jumped to the mid-40s in March 2020, and spiked to roughly 55% in early 2026. The GARCH(1,1) estimate tracks those spikes closely and decays back slowly, the usual volatility clustering story. Calm days follow calm days, wild days follow wild days.
 
 ## The strategies
 
-Looking at the equity curves (log scale), buy-and-hold ends around 2.9x. The rules all finish behind it, roughly in this order: momentum, vol targeting, the MA trend, and trend plus vol last at around 1.8x.
+Buy-and-hold returned about 11.5% a year with 17.2% volatility, a Sharpe of 0.55 (using a 2% risk-free rate) and a total gain of 195%, so roughly 2.95x. None of the rules beat that on total return. Momentum finished at 2.34x, vol targeting at 2.30x, the MA trend rule at 2.19x and trend plus vol last at 1.77x.
 
-Where the rules earn their keep is the drawdown panel:
+Risk-adjusted, the picture changes. Vol targeting earned 8.8% a year on just 11.2% vol, for a Sharpe of 0.60 and a Sortino of 0.81. It's the only rule that beat buy-and-hold on Sharpe, Sortino and Calmar. The drawdown panel shows where that comes from:
 
-- Buy-and-hold is sitting near its worst drawdown of the decade right now, about −34% from the 2026 peak.
-- The 50/200 trend rule had its own bad patch in 2022–2023 (close to −29%) because it kept getting chopped in and out. But it went flat partway through this year's sell-off, which is why its line goes horizontal at the end.
-- Vol targeting was the smoothest the whole way through. It cut size automatically when vol spiked in 2020 and again in 2026, so its drawdowns stayed noticeably shallower.
+- Buy-and-hold is sitting at its worst drawdown of the decade right now, −33.9% from the 2026 peak.
+- The 50/200 trend rule had its own bad patch in 2022–2023 because it kept getting chopped in and out, and its max drawdown was still −29.3%. It did go flat partway through this year's sell-off, which is why its line goes horizontal at the end.
+- Vol targeting was the smoothest the whole way through. It cut size automatically when vol spiked in 2020 and again in 2026, and its worst drawdown was −18.3%, a bit over half of buy-and-hold's.
 
-So the honest summary: none of these rules beat buy-and-hold on total return over this particular decade, but several of them gave a much better ride, and the trend filter did step aside during the 2026 drop. Whether that's a good trade depends entirely on whether you are measured on returns or on returns per unit of pain.
+So the honest summary: none of these rules beat buy-and-hold on total return over this decade. Trend and momentum didn't win on a risk-adjusted basis either, with Sharpe ratios of 0.41 and 0.44. Vol targeting did. Lever it up to gold's 17% vol and, on paper, it would have edged out buy-and-hold on returns too, before financing costs. Whether any of this is worth it depends on whether you're measured on returns or on returns per unit of pain.
 
 ## Why trend following underperformed here
 
