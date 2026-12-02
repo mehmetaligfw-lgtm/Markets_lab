@@ -22,7 +22,7 @@ The two hedge studies look at the same lira from opposite sides: THY earns hard 
 
 ## Headline findings
 * **THY:** a 30% swaps + 20% zero cost collar programme cuts the 95th percentile 2027 fuel bill from about $16.8bn to $14.0bn in simulation, with no upfront premium.
-* **Marti:** a 30% lira shock would push one quarter of EBITDA below interest, but forwards cost about 31% a year and lost money in 11 of 12 quarters since Dec 2023. USD cash plus a small tail option is the cheaper protection.
+* **Marti:** a 30% lira shock would push one quarter of EBITDA below total financial expense, but cash interest (about $2m a quarter, the rest is PIK) stays covered. Forwards cost about 31% a year and lost money in 11 of 12 quarters since Dec 2023. USD cash plus a small tail option is the cheaper protection.
 * **Risk report:** VaR says the TRY carry is 4% of the risk, the stress test says it is the largest single loss. For a managed currency, stress tests matter more.
 
 ## How to run
