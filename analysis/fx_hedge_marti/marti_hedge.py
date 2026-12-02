@@ -38,12 +38,15 @@ REVENUE_USD = pd.Series({
     "2026Q1": 15.427, "2026Q2": 19.99, "2026Q3": 24.73,
 })
 Q3_ADJ_EBITDA = 5.6        # [S] USD m
-Q3_NET_FIN_EXPENSE = 3.7   # [S] USD m, includes non cash items
+Q3_NET_FIN_EXPENSE = 3.7   # [S] USD m, includes PIK interest and other non cash items
+CASH_INTEREST_Q = 4.030836 / 2  # [S] interest paid in H1'26 (6-K cash flow statement), per quarter
+TL_TIME_DEPOSITS_JUN26 = 6.27   # [S] USD m equivalent held in TL time deposits at 38%, 30 Jun 2026 (6-K)
+CASH_JUN26 = 12.50              # [S] USD m, 30 Jun 2026
 LT_FIN_LIAB = 105.9        # [S] USD m at 30 Sep 2026
 CASH = 15.2                # [S] USD m at 30 Sep 2026
 CONVERSION_PRICE = 1.65    # [S] most of the convertible debt
 USD_LINKED_COST_SHARE = 0.25  # [A] cloud, software, imported parts and vehicles
-FX_VOL_ASSUMED = 0.15      # [A] USD/TRY realised vol is ~2%, but that hides jump risk
+FX_VOL_ASSUMED = 0.18      # [A] near where USD/TRY implied vol was quoted in mid 2026 (above 30% in the Q1 sell-off)
 
 
 def run():
@@ -69,15 +72,19 @@ def run():
         no_pass = R / (1 + s) - (C * (1 - USD_LINKED_COST_SHARE) / (1 + s) + C * USD_LINKED_COST_SHARE)
         # half of the move passed through to prices within the quarter [A]
         half_pass = R / (1 + s / 2) - (C * (1 - USD_LINKED_COST_SHARE) / (1 + s) + C * USD_LINKED_COST_SHARE)
-        scen.append(dict(shock=s, ebitda_no_pass=no_pass, ebitda_half_pass=half_pass,
-                         cover_no_pass=no_pass / Q3_NET_FIN_EXPENSE,
-                         cover_half_pass=half_pass / Q3_NET_FIN_EXPENSE))
+        row = dict(shock=s, ebitda_no_pass=no_pass, ebitda_half_pass=half_pass,
+                   cover_no_pass=no_pass / Q3_NET_FIN_EXPENSE,
+                   cover_cash_interest=no_pass / CASH_INTEREST_Q)
+        # sensitivity to the USD-linked cost share, which Marti does not disclose
+        for share in (0.15, 0.40):
+            row[f"ebitda_usd_share_{int(share*100)}"] = R / (1 + s) - (C * (1 - share) / (1 + s) + C * share)
+        scen.append(row)
     scen = pd.DataFrame(scen)
 
     # ---------------------------------------------------- step 3: hedge choices
     s0 = spot.iloc[-1]
     r_try, r_usd = rates["TCMB"].iloc[-1], rates["FED"].iloc[-1]
-    annual_interest = Q3_NET_FIN_EXPENSE * 4
+    annual_interest = CASH_INTEREST_Q * 4   # cash interest only; PIK is added to the notes
     fwd_1y = fx.forward_rate(s0, r_try, r_usd, 1.0)
     fwd_premium = fwd_1y / s0 - 1
     call_atmf = options.garman_kohlhagen(s0, fwd_1y, 1.0, r_try, r_usd, FX_VOL_ASSUMED, "call")
@@ -125,13 +132,15 @@ def run():
     cols = [plotting.NAVY if v >= Q3_NET_FIN_EXPENSE else plotting.ORANGE for v in scen.ebitda_no_pass]
     ax.bar(xs, scen.ebitda_no_pass, 0.55, color=cols)
     for i, v in enumerate(scen.ebitda_no_pass):
-        ax.text(i, v + 0.08, f"${v:.1f}m\n({v / Q3_NET_FIN_EXPENSE:.1f}x cover)", ha="center", fontsize=9)
-    ax.axhline(Q3_NET_FIN_EXPENSE, color=plotting.RED, ls="--", lw=1.2)
-    ax.text(len(scen) - 0.6, Q3_NET_FIN_EXPENSE + 0.12, f"Quarterly net financial expense ${Q3_NET_FIN_EXPENSE}m",
-            color=plotting.RED, ha="right", va="bottom", fontsize=9)
+        ax.text(i, v + 0.08, f"${v:.1f}m", ha="center", fontsize=9)
+    ax.axhline(Q3_NET_FIN_EXPENSE, color=plotting.RED, ls="--", lw=1.2,
+               label=f"Total financial expense incl. PIK interest, ${Q3_NET_FIN_EXPENSE}m a quarter")
+    ax.axhline(CASH_INTEREST_Q, color=plotting.TEAL, ls="--", lw=1.2,
+               label=f"Cash interest actually paid, about ${CASH_INTEREST_Q:.1f}m a quarter")
+    ax.legend(loc="upper right")
     ax.set_xticks(xs, [f"TL weakens {s:.0%}" if s else "No shock" for s in scen.shock])
     ax.set_ylabel("Quarterly adjusted EBITDA, USD m")
-    ax.set_title("A 30% lira shock would push one quarter of EBITDA below the interest bill")
+    ax.set_title("A 30% lira shock breaks total finance cost cover, but cash interest stays covered")
     ax.set_ylim(0, scen.ebitda_no_pass.max() * 1.25)
     plotting.source_note(fig, f"Base: Q3'26 revenue ${R:.1f}m, adj. EBITDA ${Q3_ADJ_EBITDA}m. Assumes {USD_LINKED_COST_SHARE:.0%} of costs are USD-linked and no price increase in the shock quarter [A].")
     plotting.save(fig, OUT / "02_interest_coverage_shock.png")
@@ -160,7 +169,7 @@ def run():
     ax.set_ylabel("TL needed to pay 12 months of interest, TL bn")
     ax.set_title("Forwards only win if the lira falls faster than the interest gap")
     ax.legend(loc="upper left")
-    plotting.source_note(fig, f"Interest ${annual_interest:.1f}m a year (Q3'26 x4). Option priced with Garman-Kohlhagen, vol {FX_VOL_ASSUMED:.0%} [A], TRY {r_try:.0%}, USD {r_usd:.0%}.")
+    plotting.source_note(fig, f"Cash interest ${annual_interest:.1f}m a year (H1'26 interest paid x2). Option priced with Garman-Kohlhagen, vol {FX_VOL_ASSUMED:.0%} [A], TRY {r_try:.0%}, USD {r_usd:.0%}.")
     plotting.save(fig, OUT / "04_hedge_choices.png")
 
     summary = {
@@ -170,7 +179,9 @@ def run():
         "breakeven_depreciation_1y": fx.breakeven_depreciation(r_try, r_usd),
         "annual_interest_usd_m": annual_interest,
         "annual_interest_try_bn_at_spot": annual_interest * s0 / 1e3,
-        "cash_months_of_interest": CASH / Q3_NET_FIN_EXPENSE * 3,
+        "cash_months_of_cash_interest": CASH / CASH_INTEREST_Q * 3,
+        "cash_interest_q": CASH_INTEREST_Q,
+        "tl_share_of_cash_jun26": TL_TIME_DEPOSITS_JUN26 / CASH_JUN26,
         "call_atmf_pct_of_notional": call_atmf / s0,
         "call_otm_strike": k_otm,
         "call_otm_pct_of_notional": call_otm / s0,
