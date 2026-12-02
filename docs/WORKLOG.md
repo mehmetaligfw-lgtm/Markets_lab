@@ -50,6 +50,13 @@ Started 2 December 2026. Notes written as I went, so I can explain every number 
 * One shared style in `marketslab/plotting.py`. Turned off matplotlib's maths parsing because dollar signs in titles were being read as formulas.
 * Checked every chart by eye for overlapping labels.
 
+## 8. Checking the assumptions against filings and the market (2 Dec, after the first PR)
+* **Fuel vol (45%):** compared with the CBOE crude oil volatility index. OVX was 44 on 2 December and averaged 50 in November, so 45% is close to what the options market prices. Kept it.
+* **USD/TRY vol (15%):** market commentary in mid 2026 put USD/TRY implied vol near 18%, after peaks above 30% in the Q1 sell-off. Raised the assumption to 18%. The tail option now costs about 3.6% of notional instead of 2.6%.
+* **Marti interest (the important one):** I had treated the $3.7m quarterly net financial expense as if it were cash. The Q2'26 6-K and the FY25 20-F show the 2028 notes pay 15% as 10% cash plus 5% PIK, and the April 2029 notes are 12.5% PIK. Interest actually paid in H1'26 was $4.03m, about $2.0m a quarter. So a 30% lira shock breaks cover of total financial expense but not of cash interest. Rewrote the conclusion and the chart.
+* **Marti cash:** at 30 June about half of the $12.5m cash was in TL time deposits at 38%. My first draft said the cash "could" be held in USD as a natural hedge; it is partly in TL already, earning the carry.
+* **USD-linked cost share (25%):** neither the 20-F nor the 6-K splits costs by currency (all employees are in Türkiye, so payroll is TL). Kept 25% as an assumption and added 15% and 40% as a sensitivity. The conclusion holds at 40%.
+
 ## Next
 * Flash note templates for TÜFE (3 Dec), FOMC (9 Dec) and PPK (10 Dec).
 * Weekly "week ahead" note.
