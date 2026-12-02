@@ -21,7 +21,7 @@
 | Gallons per tonne | 330 | A | about 1,250 litres per tonne |
 | 2026 capacity growth | 4% | A | THY cut its 10% target, 3Q was +3.2% |
 | Fuel efficiency gain | 1% a year | A | new aircraft deliveries |
-| 2027 fuel vol | 45% | A | 2024: 29%, 2025: 34%, 2026: 62% realised |
+| 2027 fuel vol | 45% | A | 2024: 29%, 2025: 34%, 2026: 62% realised; CBOE crude oil vol index (OVX) was 44 on 2 Dec 2026, November average 50 |
 | Forward curve | flat at today's price | A | no futures data in the snapshot |
 | USD / EUR rates | 4% / 2% | A | for discounting and forwards |
 
