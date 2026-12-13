@@ -30,7 +30,7 @@ That cuts both ways for 2027. If Brent stays in the $80s, base effects drag head
 
 ## 3. The Fed hiked twice under a chair expected to cut
 
-Kevin Warsh became Fed chair in May. Plenty of people expected him to deliver the cuts the White House wanted. Instead, with PCE inflation at 3.7%, the Fed hiked in September (the first increase since 2023) and again on 9 December, to 4.00-4.25%. Both votes were unanimous. The new dot plot shows two more hikes in 2027 and a longer-run neutral rate of 3.4%.
+Kevin Warsh became Fed chair in May. Many expected him to deliver the cuts the White House wanted. Instead, with PCE inflation at 3.7%, the Fed hiked in September (the first increase since 2023) and again on 9 December, to 4.00-4.25%. Both votes were unanimous. The new dot plot shows two more hikes in 2027 and a longer-run neutral rate of 3.4%.
 
 The ECB hiked twice. The Bank of Japan took rates to a 31-year high. The only major central bank I track that cut was Turkey's.
 
@@ -60,7 +60,7 @@ Sorting every month since 1900 by the inflation rate at the time: below 3% infla
 
 ![Stock-bond correlation](../output/charts/g_stock_bond_corr.png)
 
-The same story shows up in correlations. From 2000 to 2020 stocks and bonds moved in opposite directions, which is why 60/40 worked so well. After the 2022 inflation shock that flipped, and it stayed slightly positive through most of 2026. Only the November sell-off, a growth scare where bonds rallied, pushed it back negative. Whether the hedge comes back depends almost entirely on inflation.
+Correlations point the same way. From 2000 to 2020 stocks and bonds moved in opposite directions, which is why 60/40 worked so well. After the 2022 inflation shock that flipped, and it stayed slightly positive through most of 2026. Only the November sell-off, a growth scare where bonds rallied, pushed it back negative. Whether the hedge comes back depends almost entirely on inflation.
 
 ## 6. Gold: the deepest early unwind of the three great peaks
 
@@ -70,7 +70,7 @@ Gold had its best year since 1979 in 2025, closed at a record $5,478 on 29 Janua
 
 Nine months after the peak, on monthly averages, gold is down 24%. After the 1980 peak it was down 2% at the same point, after 2011 down 10%. Rising real yields and leveraged futures selling did most of the damage.
 
-Two things stop me from calling it a full-blown bust. Central banks bought 321 tonnes in Q3, up 42% on a year earlier, and they bought more as the price fell. That looks like long-term reserve management rather than momentum trading. And gold's old link to real yields has been broken since 2022: its five-year sensitivity to real yields went from about -4.6 to +1.6.
+I would not call it a full bust yet, for two reasons. Central banks bought 321 tonnes in Q3, up 42% on a year earlier, and they bought more as the price fell. That looks like long-term reserve management rather than momentum trading. And gold's old link to real yields has been broken since 2022: its five-year sensitivity to real yields went from about -4.6 to +1.6.
 
 Still, gold in today's dollars is about 30% above the 1980 peak, so it is cheaper than in January but not cheap by historical standards.
 
