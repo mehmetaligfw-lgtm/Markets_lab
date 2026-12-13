@@ -1,0 +1,4 @@
+Scenario,Prob.,CPI end-2027 %,Policy rate end-2027 %,USD/TRY end-2027,Lira depreciation %
+Base: slow grind,0.55,23.0,30.0,60.6,18.3
+Bull: peace + credibility,0.2,19.0,26.0,57.5,12.3
+Bear: second shock,0.25,32.0,42.0,71.9,40.4

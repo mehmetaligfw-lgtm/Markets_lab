@@ -1,0 +1,4 @@
+data/raw/
+report/outlook.html
+__pycache__/
+*.pyc

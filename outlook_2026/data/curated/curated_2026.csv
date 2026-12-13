@@ -1,0 +1,203 @@
+date,series,value,unit,note,source
+2024-09-30,tr_cpi_yoy,49.38,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2024-10-31,tr_cpi_yoy,48.58,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2024-11-30,tr_cpi_yoy,47.09,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2024-12-31,tr_cpi_yoy,44.38,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-01-31,tr_cpi_yoy,42.12,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-02-28,tr_cpi_yoy,39.05,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-03-31,tr_cpi_yoy,38.10,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-04-30,tr_cpi_yoy,37.86,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-05-31,tr_cpi_yoy,35.41,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-06-30,tr_cpi_yoy,35.05,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-07-31,tr_cpi_yoy,33.52,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-08-31,tr_cpi_yoy,32.95,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-09-30,tr_cpi_yoy,33.29,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-10-31,tr_cpi_yoy,32.87,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-11-30,tr_cpi_yoy,31.07,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-12-31,tr_cpi_yoy,30.89,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-01-31,tr_cpi_yoy,30.65,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-02-28,tr_cpi_yoy,31.53,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-03-31,tr_cpi_yoy,30.87,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-04-30,tr_cpi_yoy,32.37,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-05-31,tr_cpi_yoy,32.61,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-06-30,tr_cpi_yoy,32.11,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-07-31,tr_cpi_yoy,31.75,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-08-31,tr_cpi_yoy,31.51,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-09-30,tr_cpi_yoy,29.73,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-10-31,tr_cpi_yoy,29.77,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-11-30,tr_cpi_yoy,30.08,pct,,https://www.sbb.gov.tr/2026-yili-kasim-ayi-tuketici-ve-uretici-fiyat-gelismeleri-aciklandi/
+2024-09-30,tr_cpi_mom,2.97,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2024-10-31,tr_cpi_mom,2.88,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2024-11-30,tr_cpi_mom,2.24,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2024-12-31,tr_cpi_mom,1.03,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-01-31,tr_cpi_mom,5.03,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-02-28,tr_cpi_mom,2.27,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-03-31,tr_cpi_mom,2.46,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-04-30,tr_cpi_mom,3.00,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-05-31,tr_cpi_mom,1.53,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-06-30,tr_cpi_mom,1.37,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-07-31,tr_cpi_mom,2.06,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-08-31,tr_cpi_mom,2.04,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-09-30,tr_cpi_mom,3.23,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-10-31,tr_cpi_mom,2.55,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-11-30,tr_cpi_mom,0.87,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2025-12-31,tr_cpi_mom,0.89,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-01-31,tr_cpi_mom,4.84,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-02-28,tr_cpi_mom,2.96,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-03-31,tr_cpi_mom,1.94,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-04-30,tr_cpi_mom,4.18,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-05-31,tr_cpi_mom,1.71,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-06-30,tr_cpi_mom,0.99,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-07-31,tr_cpi_mom,1.78,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-08-31,tr_cpi_mom,1.84,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-09-30,tr_cpi_mom,1.84,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-10-31,tr_cpi_mom,2.58,pct,,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri
+2026-11-30,tr_cpi_mom,1.11,pct,,https://www.sbb.gov.tr/2026-yili-kasim-ayi-tuketici-ve-uretici-fiyat-gelismeleri-aciklandi/
+2025-01-23,tr_policy_rate,45.0,pct,MPC decision,https://www.ensonhaber.com/ekonomi/son-dakika-tcmb-mart-2026da-politika-faizini-yuzde-37de-sabit-tuttu
+2025-03-06,tr_policy_rate,42.5,pct,MPC decision,https://www.ensonhaber.com/ekonomi/son-dakika-tcmb-mart-2026da-politika-faizini-yuzde-37de-sabit-tuttu
+2025-04-17,tr_policy_rate,46.0,pct,emergency tightening after March 2025 shock,https://www.alomaliye.com/wp-content/uploads/2025/12/tcmb-2026-para-politikasi.pdf
+2025-07-24,tr_policy_rate,43.0,pct,easing restarts from 46,https://fintables.com/arastirma/yazilar/ekonomi-analizi-101/faiz-indirimleri-devlet-tahvillerine-nasil-yansiyor/pdf
+2025-09-11,tr_policy_rate,40.5,pct,MPC decision,https://www.milliyet.com.tr/galeri/merkez-bankasi-aralik-2025-faiz-karari-ne-zaman-saat-kacta-aciklanacak-tcmb-aralik-ayi-faiz-beklentisi-ne-yonde-7495718
+2025-10-23,tr_policy_rate,39.5,pct,MPC decision,https://www.milliyet.com.tr/galeri/merkez-bankasi-aralik-2025-faiz-karari-ne-zaman-saat-kacta-aciklanacak-tcmb-aralik-ayi-faiz-beklentisi-ne-yonde-7495718
+2025-12-11,tr_policy_rate,38.0,pct,150bp cut,https://tr.euronews.com/2025/12/11/merkez-bankasi-150-baz-puan-indirimle-faiz-oranini-yuzde-38-seviyesine-dusurdu
+2026-01-22,tr_policy_rate,37.0,pct,100bp cut,https://www.forbes.com.tr/para-yatirim/merkez-bankasi-faiz-karari-acikladi-tcmb-politika-faizi
+2026-03-12,tr_policy_rate,37.0,pct,hold; ON lending 40,https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/PPK/PPK+Toplanti+Kararlari/DUY2026-12
+2026-04-22,tr_policy_rate,37.0,pct,hold,https://tr.tradingeconomics.com/turkey/currency/news/550928
+2026-06-11,tr_policy_rate,37.0,pct,hold,https://www.cumhuriyet.com.tr/ekonomi/turkiye-cumhuriyet-merkez-bankasi-faiz-kararini-acikladi-2523167
+2026-07-23,tr_policy_rate,37.0,pct,hold,https://www.yeniankara.com.tr/ekonomi/tcmb-faizi-yuzde-36da-sabit-tuttu-iste-merkez-bankasinin-12-aylik-faiz-karnesi-193399
+2026-09-10,tr_policy_rate,37.0,pct,hold,https://www.yeniankara.com.tr/ekonomi/tcmb-faizi-yuzde-36da-sabit-tuttu-iste-merkez-bankasinin-12-aylik-faiz-karnesi-193399
+2026-10-22,tr_policy_rate,36.0,pct,100bp cut,https://www.politikam.com/merkez-bankasi-faiz-karari-10-aralik-2026-tcmb-faiz-karari-aciklandi
+2026-12-10,tr_policy_rate,36.0,pct,hold,https://www.qnbinvest.com.tr/investodak/qnbarastirma/tcmb-aralik-ayi-faiz-kararini-acikladi-politika-faizi-36da-sabit-tutuldu
+2025-12-31,tr_usdtry,42.95,TRY,month-end close,https://www.endeks24.com/dolar-try-ekim-ayinda-yuzde-1-9-artti
+2026-01-31,tr_usdtry,43.42,TRY,month-end CBRT selling rate,https://www.hisse.net/haber/amp/2026-doviz-karnesi-yilbasindan-bugune-euro-ve-dolarda-aylik-degisim-110164
+2026-02-28,tr_usdtry,43.92,TRY,month-end CBRT selling rate,https://www.hisse.net/haber/amp/2026-doviz-karnesi-yilbasindan-bugune-euro-ve-dolarda-aylik-degisim-110164
+2026-03-31,tr_usdtry,44.48,TRY,month-end CBRT selling rate,https://www.hisse.net/haber/amp/2026-doviz-karnesi-yilbasindan-bugune-euro-ve-dolarda-aylik-degisim-110164
+2026-04-30,tr_usdtry,45.07,TRY,month-end CBRT selling rate,https://www.hisse.net/haber/amp/2026-doviz-karnesi-yilbasindan-bugune-euro-ve-dolarda-aylik-degisim-110164
+2026-05-31,tr_usdtry,45.74,TRY,month-end close,https://www.endeks24.com/dolar-try-ekim-ayinda-yuzde-1-9-artti
+2026-06-30,tr_usdtry,46.64,TRY,month-end close,https://www.endeks24.com/dolar-try-ekim-ayinda-yuzde-1-9-artti
+2026-07-31,tr_usdtry,47.51,TRY,month-end close,https://www.endeks24.com/dolar-try-ekim-ayinda-yuzde-1-9-artti
+2026-08-31,tr_usdtry,48.16,TRY,month-end close,https://www.endeks24.com/dolar-try-ekim-ayinda-yuzde-1-9-artti
+2026-09-30,tr_usdtry,49.01,TRY,month-end close,https://www.endeks24.com/dolar-try-ekim-ayinda-yuzde-1-9-artti
+2026-10-31,tr_usdtry,49.93,TRY,month-end close,https://www.endeks24.com/dolar-try-ekim-ayinda-yuzde-1-9-artti
+2026-12-11,tr_usdtry,51.21,TRY,latest (11 Dec),https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497
+2025-12-31,tr_bist100,11261.52,index,2025 close,https://www.gzt.com/ekonomi/piyasalar-2025i-artida-kapatiyor-bist-100de-yilin-son-islem-gunu-ekonomi-haberleri-3826510
+2026-01-16,tr_bist100,12748.0,index,+13.2% after 12 sessions (derived),https://www.cnbce.com/borsa/borsa-istanbulda-2026-rallisi-son-25-yilin-en-agresif-baslangici-gerceklesiyor-h23338
+2026-02-10,tr_bist100,13998.18,index,year high (intraday),https://www.borsagundem.com.tr/bist-100de-zirveye-gore-en-cok-geri-cekilen-ve-dip-seviyesine-en-yakin-hisseler
+2026-06-30,tr_bist100,14121.9,index,H1 +25.4% (derived),https://halktv.com.tr/ekonomi/borsada-6-ayin-sampiyonu-v-1040044h
+2026-11-25,tr_bist100,10655.74,index,close,https://www.endeks24.com/bist-100-haftayi-yuzde-1-34-dususle-kapatti-100-hissenin-79-u-geriledi
+2026-12-04,tr_bist100,10922.46,index,close,https://www.endeks24.com/bist-100-haftayi-yuzde-1-34-dususle-kapatti-100-hissenin-79-u-geriledi
+2026-12-11,tr_bist100,10775.95,index,close,https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497
+2025-12-02,tr_cds5y,233,bp,lowest since 2018,https://paratic.com/turkiyenin-risk-primi-cds-7-yilin-en-dusugune-geriledi/
+2026-01-09,tr_cds5y,204,bp,7-year low,https://www.turkiyegazetesi.com.tr/kose-yazilari/omer-faruk-bingol/cdse-dikkat-1760651
+2026-03-09,tr_cds5y,262,bp,war shock,https://www.forbes.com.tr/ekonomi/turkiye-nin-risk-primi-bes-ayin-zirvesine-cikti
+2026-04-03,tr_cds5y,311.12,bp,52-week high,https://www.forbes.com.tr/ekonomi/turkiye-nin-kredi-risk-primi-dort-ay-sonra-artti
+2026-06-15,tr_cds5y,225,bp,US-Iran deal hopes,https://www.aa.com.tr/en/economy/turkiyes-cds-falls-to-lowest-level-since-february-as-us-iran-deal-boosts-sentiment/3967267
+2026-08-26,tr_cds5y,217,bp,low since Feb,https://aa.com.tr/en/turkiye/turkiye-s-credit-default-swap-sees-lowest-in-65-months/4038073
+2026-09-28,tr_cds5y,251,bp,fund crisis,https://www.forbes.com.tr/ekonomi/turkiye-nin-kredi-risk-primi-dort-ay-sonra-artti
+2026-11-24,tr_cds5y,274,bp,7-month high,https://www.borsagundem.com.tr/turkiyenin-risk-primi-yedi-ayin-zirvesine-cikti
+2026-12-04,tr_cds5y,280.34,bp,,https://paraajansi.com.tr/ekonomi/turkiyenin-risk-primi-280i-asti-fon-krizi-cdsyi-de-etkiliyor-mu-22232353h
+2026-01-02,tr_10y,28.74,pct,,https://www.endeks24.com/10-yillik-tahvil-faizi-gun-icinde-yuzde-37-ye-dayanip-kapanista-geriledi
+2026-02-26,tr_10y,30.18,pct,,https://cdn.gedik.com/cdn/bulletin/2026/02/26/DIBS_Bulten_26_02_2026_41237701.pdf
+2026-05-20,tr_10y,35.65,pct,,https://cdn.gedik.com/cdn/bulletin/2026/05/20/DIBS_Bulten_20_05_2026_92fe3e48.pdf
+2026-09-03,tr_10y,34.35,pct,,https://cdn.gedik.com/cdn/bulletin/2026/09/03/DIBS_Bulten_03_09_2026_5ed341b1.pdf
+2026-11-18,tr_10y,36.74,pct,record close,https://www.endeks24.com/10-yillik-tahvil-faizi-gun-icinde-yuzde-37-ye-dayanip-kapanista-geriledi
+2026-02-26,tr_2y,36.21,pct,,https://cdn.gedik.com/cdn/bulletin/2026/02/26/DIBS_Bulten_26_02_2026_41237701.pdf
+2026-05-20,tr_2y,43.50,pct,,https://cdn.gedik.com/cdn/bulletin/2026/05/20/DIBS_Bulten_20_05_2026_92fe3e48.pdf
+2026-09-03,tr_2y,39.78,pct,,https://cdn.gedik.com/cdn/bulletin/2026/09/03/DIBS_Bulten_03_09_2026_5ed341b1.pdf
+2026-11-27,tr_2y,41.32,pct,,https://paraajansi.com.tr/amp/piyasalar/yabanci-yatirimcilar-tahvil-piyasasinda-satisa-gecti-22232126
+2025-12-26,tr_reserves_gross,193.9,USD bn,,https://www.bloomberght.com/tcmb-nin-rezervlerinde-yukselis-suruyor-3765257
+2026-01-30,tr_reserves_gross,218.2,USD bn,record,https://www.bloomberght.com/tcmb-rezervlerinde-rekor-serisi-suruyor-3768369
+2026-12-04,tr_reserves_gross,140.2,USD bn,,https://www.alomaliye.com/2026/12/10/resmi-rezervler-140-2-milyar-dolara-yukseldi/
+2025-12-26,tr_reserves_gold,116.9,USD bn,,https://tr.al-ain.com/article/tcmb-rezervleri-199-9-milyar-dolara-cikti
+2026-12-04,tr_reserves_gold,85.8,USD bn,,https://www.politikam.com/merkez-bankasi-rezervleri-10-aralik-2026-tcmb-altin-doviz-rezervleri
+2025-12-26,tr_reserves_fx,76.98,USD bn,,https://uzmanpara.milliyet.com.tr/uzmanpara/merkez-bankasinin-rezervleri-aciklandi-7514350
+2026-12-04,tr_reserves_fx,46.9,USD bn,,https://www.politikam.com/merkez-bankasi-rezervleri-10-aralik-2026-tcmb-altin-doviz-rezervleri
+2025-12-26,tr_reserves_net,79.8,USD bn,,https://www.bloomberght.com/tcmb-nin-rezervlerinde-yukselis-suruyor-3765257
+2026-12-04,tr_reserves_net,33.3,USD bn,,https://bloomberght.com/tcmb-rezervleri-3797311
+2025-12-26,tr_reserves_net_ex_swap,67.5,USD bn,,https://tr.al-ain.com/article/tcmb-rezervleri-199-9-milyar-dolara-cikti
+2026-12-04,tr_reserves_net_ex_swap,0.27,USD bn,,https://bloomberght.com/tcmb-rezervleri-3797311
+2026-02-28,tr_ca_12m,-35.4,USD bn,,https://www.sozcu.com.tr/tcmb-acikladi-cari-acikta-son-durum-ne-p309736
+2026-08-31,tr_ca_12m,-41.3,USD bn,,https://www.haberturk.com/yagmur-yagdi-gunes-ve-ruzgar-artti-ayda-1-milyar-dolar-kurtardik-3928295-ekonomi
+2026-09-30,tr_ca_12m,-39.2,USD bn,,https://www.haberturk.com/yagmur-yagdi-gunes-ve-ruzgar-artti-ayda-1-milyar-dolar-kurtardik-3928295-ekonomi
+2026-10-31,tr_ca_12m,-38.4,USD bn,,https://www.alomaliye.com/2026/12/11/ekimde-cari-fazla-1-milyar-dolari-asti/
+2026-10-31,tr_ca_12m_ex_gold_energy,29.1,USD bn,,https://www.alomaliye.com/2026/12/11/cari-denge-ust-uste-dorduncu-ay-fazla-verdi/
+2025-12-31,tr_net_energy_imports_2025,47.2,USD bn,full year 2025,https://www.bloomberght.com/turkiyenin-enerji-faturasinda-jeopolitik-baski-3770465
+2025-09-30,tr_gdp_yoy,3.9,pct,Q3 2025,https://www.timeturk.com/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu-beklentinin-ustunde
+2025-12-31,tr_gdp_yoy,3.5,pct,Q4 2025,https://www.timeturk.com/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu-beklentinin-ustunde
+2026-03-31,tr_gdp_yoy,2.6,pct,Q1 2026,https://www.borsagundem.com.tr/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu
+2026-06-30,tr_gdp_yoy,2.2,pct,Q2 2026 revised,https://www.borsagundem.com.tr/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu
+2026-09-30,tr_gdp_yoy,3.0,pct,Q3 2026,https://www.sbb.gov.tr/?p=65970
+2026-02-12,tr_cbrt_fcst_2026,18.0,pct,ER 2026-I midpoint of 15-21,https://www.bloomberght.com/yilin-ilk-enflasyon-raporu-3768937
+2026-05-14,tr_cbrt_fcst_2026,26.0,pct,ER 2026-II,https://tr.euronews.com/2026/08/13/merkez-bankasi-2026-yil-sonu-enflasyon-tahminini-yuzde-28e-yukseltti
+2026-08-13,tr_cbrt_fcst_2026,28.0,pct,ER 2026-III,https://tr.euronews.com/2026/08/13/merkez-bankasi-2026-yil-sonu-enflasyon-tahminini-yuzde-28e-yukseltti
+2026-11-12,tr_cbrt_fcst_2026,29.5,pct,ER 2026-IV,https://www.alomaliye.com/2026/11/12/tcmbnin-yil-sonu-enflasyon-tahmini-yuzde-29-5/
+2026-02-12,tr_cbrt_interim_2026,16.0,pct,,https://www.bloomberght.com/yilin-ilk-enflasyon-raporu-3768937
+2026-11-12,tr_cbrt_interim_2026,24.0,pct,,https://www.alomaliye.com/2026/11/12/tcmbnin-yil-sonu-enflasyon-tahmini-yuzde-29-5/
+2026-11-12,tr_cbrt_fcst_2027,21.0,pct,,https://www.alomaliye.com/2026/11/12/tcmbnin-yil-sonu-enflasyon-tahmini-yuzde-29-5/
+2026-11-12,tr_cbrt_fcst_2028,13.5,pct,,https://www.alomaliye.com/2026/11/12/tcmbnin-yil-sonu-enflasyon-tahmini-yuzde-29-5/
+2026-08-31,tr_mmf_aum,3581,TRY bn,standard+participation+hedge MMFs,https://www.bloomberght.com/fonlarda-dolarizasyon-orani-eylul-de-yukseldi-3789809
+2026-09-28,tr_mmf_aum,2799,TRY bn,after fund crisis,https://www.bloomberght.com/fonlarda-dolarizasyon-orani-eylul-de-yukseldi-3789809
+2025-12-10,us_fed_upper,3.75,pct,cut to 3.50-3.75,https://nam.org/?p=38795
+2026-09-16,us_fed_upper,4.00,pct,first hike since 2023,https://www.axios.com/2026/09/16/fed-rates-warsh-trump
+2026-12-09,us_fed_upper,4.25,pct,hike to 4.00-4.25,https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+2026-11-30,us_cpi_yoy_headline,3.7,pct,Nov 2026,https://kalshi.com/markets/kxgoldevent/gold-at-9-30am-et-us-pce-inflation-gdp/kxgoldevent-23dec260930
+2026-11-30,us_unemployment,4.0,pct,Nov 2026,https://stockanalysis.com/news/us-jobs-report-november-2026/
+2026-12-09,sep_pce_2026,3.7,pct,Dec SEP median,https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/
+2026-12-09,sep_core_pce_2026,3.3,pct,Dec SEP median,https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/
+2026-12-09,sep_core_pce_2027,2.7,pct,Dec SEP median,https://247wallst.com/investing/2026/12/10/8-fed-officials-now-see-3-more-rate-hikes-in-2027-the-new-dot-plot-shows/
+2026-12-09,sep_gdp_2026,2.9,pct,Dec SEP median,https://247wallst.com/investing/2026/12/10/8-fed-officials-now-see-3-more-rate-hikes-in-2027-the-new-dot-plot-shows/
+2026-12-09,sep_rate_2028,4.1,pct,Dec SEP median,https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/
+2026-12-09,sep_rate_2029,3.6,pct,Dec SEP median,https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/
+2026-12-09,sep_rate_longrun,3.4,pct,Dec SEP median,https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/
+2026-10-06,us_spx,7818.93,index,record close,https://journalarta.com/en/2026/11/21/sp-500-correction-ai-stocks-slide/
+2026-11-20,us_spx,6910.39,index,correction low close,https://journalarta.com/en/2026/11/21/sp-500-correction-ai-stocks-slide/
+2026-12-10,us_spx,7046.57,index,,https://kalshi.com/markets/kxinxevent/s-p-500-at-10-15am-et-michigan-sentiment-final/kxinxevent-18dec261015
+2026-12-11,us_spx,7066.17,index,YTD +3.2%,https://magica.com/news/wall-street-rebound-oil-ai-financing
+2026-12-11,us_spx_ytd,3.2,pct,,https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/
+2026-12-11,us_nasdaq,23587.96,index,,https://magica.com/news/wall-street-rebound-oil-ai-financing
+2026-10-15,us_10y_peak,5.365,pct,highest since 2002 (approx date),https://www.actionforex.com/?p=657380
+2026-12-10,us_10y,4.92,pct,,https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10
+2026-12-10,us_2y,4.78,pct,,https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10
+2026-01-27,dxy,97.5,index,2026 low area,https://www.fxstreet.com/news/us-dollar-index-hovers-near-9750-as-10-year-yield-rises-fed-outlook-shifts-202602030403
+2026-11-27,dxy,104.95,index,,https://stocktwits.com/news/markets/equity/the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week-3/cN5JmuXR9sn
+2026-12-07,dxy,104.61,index,,https://journalarta.com/en/2026/12/07/us-treasury-eurozone-yields-drop-dollar-slips-before-fed/
+2025-12-31,gold_close,4354.15,USD/oz,,https://meltvalue.com/gold-price-on/2026-12-09
+2026-01-29,gold_close,5477.79,USD/oz,record close,https://meltvalue.com/gold-price-on/2026-12-09
+2026-11-20,gold_close,3538.61,USD/oz,52-week low close,https://meltvalue.com/gold-price-on/2026-12-09
+2026-12-09,gold_close,3833.26,USD/oz,,https://meltvalue.com/gold-price-on/2026-12-09
+2026-01-07,brent_fut,59.96,USD/bbl,,https://primexbt.com/market-research/brent-oil-price-prediction-forecast/
+2026-03-31,brent_fut,118.35,USD/bbl,,https://primexbt.com/market-research/brent-oil-price-prediction-forecast/
+2026-12-09,brent_fut,89.70,USD/bbl,settle,https://www.nationthailand.com/news/world/40074465
+2026-12-11,brent_fut,83.80,USD/bbl,,https://kalshi.com/markets/kxbrentd/event/kxbrentd-26dec1417
+2025-06-30,cofer_usd,57.08,pct,,https://data.imf.org/en/news/imf data brief december 19
+2025-09-30,cofer_usd,56.92,pct,,https://data.imf.org/en/news/imf data brief december 19
+2025-12-31,cofer_usd,56.77,pct,,https://data.imf.org/en/news/march%2027
+2026-03-31,cofer_usd,57.13,pct,,https://data.imf.org/en/news/imf%20data%20brief%20july%20
+2026-06-30,cofer_usd,56.70,pct,,https://data.imf.org/en/news/imf%20data%20brief%20september%2030
+2025-09-30,cofer_eur,20.33,pct,,https://data.imf.org/en/news/imf data brief december 19
+2025-12-31,cofer_eur,20.25,pct,,https://data.imf.org/en/news/march%2027
+2026-03-31,cofer_eur,20.03,pct,,https://data.imf.org/en/news/imf%20data%20brief%20july%20
+2026-06-30,cofer_eur,20.60,pct,,https://data.imf.org/en/news/september%2030
+2025-09-30,cofer_cny,1.93,pct,,https://data.imf.org/en/news/imf data brief december 19
+2025-12-31,cofer_cny,1.95,pct,,https://data.imf.org/en/news/march%2027
+2026-03-31,cofer_cny,1.99,pct,,https://data.imf.org/en/news/imf%20data%20brief%20july%20
+2026-06-30,cofer_cny,2.11,pct,,https://data.imf.org/en/news/september%2030
+2001-12-31,cofer_usd_peak,72.0,pct,approx peak,https://www.intellinews.com/dollar-s-grip-on-global-reserves-slips-to-lowest-level-this-century-454331/
+2025-09-30,cb_gold_q,226.3,tonnes,Q3 2025,https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks
+2026-09-30,cb_gold_q,321.2,tonnes,Q3 2026,https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks
+2026-09-30,cb_gold_ytd,675,tonnes,Jan-Sep 2026,https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks
+2025-12-31,cb_gold_fy,848,tonnes,FY 2025,https://digg.com/world-business/l4pjitqo
+2025-12-31,ai_capex_big4,410,USD bn,2025 actual (GOOGL MSFT AMZN META),https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion
+2026-12-31,ai_capex_big4,725,USD bn,2026 plans after Q1 calls,https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion
+2026-12-31,ai_capex_moodys,785,USD bn,6 hyperscalers incl ORCL and CoreWeave,https://datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/
+2027-12-31,ai_capex_moodys,1000,USD bn,approaching 1tn,https://datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/
+2026-11-18,ant_ipo_price,83,USD,above 70-78 range,https://www.renaissancecapital.com/IPO-Center/News/122776/anthropic-prices-upsized-ipo-at-83-above-the-range
+2026-11-18,ant_ipo_proceeds,81.3,USD bn,largest IPO ever,https://www.renaissancecapital.com/IPO-Center/News/122776/anthropic-prices-upsized-ipo-at-83-above-the-range
+2026-11-19,ant_first_close,97.17,USD,+17%,https://dealroom.co/charts/anthropic-ipo
+2026-12-01,btc_ytd,-32,pct,,https://econotimes.com/Bitcoin-Gains-2-74-in-December-as-2026-YTD-Loss-Reaches-32-1782183
+2026-12-07,nikkei_ytd,18.4,pct,,https://www.advisorperspectives.com/dshort/updates/2021/03/22/world-markets-update-march-22-2021
+2026-12-07,tsx_ytd,11.3,pct,,https://www.advisorperspectives.com/dshort/updates/2021/03/22/world-markets-update-march-22-2021
+2026-12-07,ftse_ytd,10.5,pct,,https://www.advisorperspectives.com/dshort/updates/2021/03/22/world-markets-update-march-22-2021
+2026-09-10,ecb_depo,2.50,pct,second hike of 2026,https://www.centralbanking.com/node/7976876
+2026-09-18,boj_rate,1.25,pct,31-year high,https://digg.com/world-business/i558tbth
+2026-09-17,boe_rate,3.75,pct,hold,https://www.familywealthreport.com/printarticle.php?id=208435

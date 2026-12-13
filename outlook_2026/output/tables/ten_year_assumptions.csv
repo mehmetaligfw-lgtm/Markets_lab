@@ -1,0 +1,6 @@
+Asset,"Expected return % p.a. (USD, nominal)",How we got there
+US large-cap equities,3.3,CAPE regression (38.3) gives 0.8% real + 2.5% inflation
+US 10y Treasury,5.0,Starting yield; historically explains most of 10y bond returns
+US cash,3.8,Average of SEP path 2027 to 2029 plus long-run 3.4%
+60/40 US,4.0,"Weighted, no rebalancing bonus"
+Gold,3.0,0.5% real (below its 1971-2025 average) with the real price still ~1.3x the 1980 top
