@@ -10,7 +10,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 1
     dict(tag="Türkiye · Dashboard", toc="Turkey at a glance",
-         title="Turkey in 2026: the numbers that matter",
+         title="Turkey in 2026: key numbers",
          dek="Eight figures that summarise the year. Each one gets its own page in this section.",
          blocks=[
              ("kpis", [("30.1%", "CPI y/y in November, vs 30.9% in Dec 2025. Target was 16%, now 24%", "r"),
@@ -22,14 +22,14 @@ PAGES = [
                        ("280bp", "5y CDS on 4 Dec, up from a 204bp low in January", ""),
                        ("+18.3%", "USD return on TRY cash at the policy rate, 2026 to date", "g")]),
              ("cols", [
-                 "The story of Turkey's year is a programme that kept its shape under three separate shocks. The Iran war arrived in "
+                 "Turkey's stabilisation programme went through three separate shocks this year and stayed in place. The Iran war arrived in "
                  "February and pushed up energy prices for a country that imports two-thirds of its energy. Global rates rose from "
                  "September, which pulled foreign money out of local bonds. And in mid-September a domestic fund crisis froze 131 "
                  "investment funds and triggered a run on money market funds.",
                  "Through all of it, the central bank kept the lira on a slow, predictable path and the economy kept growing. What it "
                  "did not manage was the main goal: inflation ended the year near where it started. The 2026 interim target moved from "
                  "16% to 24%, and the year-end forecast from 18% to 29.5%.",
-                 "Our verdict: the stabilisation programme survived a very bad year, but it bought survival with reserves and time. "
+                 "Our assessment: the programme got through a very difficult year, but at the cost of reserves and time. "
                  "2027 has to deliver the disinflation that 2026 did not.",
              ]),
              ("box", "Key dates", [
@@ -39,7 +39,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 2
     dict(tag="Türkiye · History", toc="The long view on inflation",
-         title="The third high-inflation era in sixty years",
+         title="Turkey's third high-inflation period in sixty years",
          dek="Before we look at 2026, a reminder of why disinflation in Turkey is hard: the country has lived through two long inflation eras already.",
          blocks=[
              ("img", "t_inflation_history"),
@@ -47,22 +47,22 @@ PAGES = [
                  "World Bank data shows annual average inflation above 50% for most of 1979-1999, with the 1990s averaging 77%. "
                  "It took a banking crisis, an IMF programme, an independent central bank and a currency redenomination to bring it "
                  "into single digits by the mid-2000s. That low-inflation decade (roughly 2004-2016, averaging about 8%) is the "
-                 "exception in Turkey's modern history, not the rule.",
+                 "exception in Turkey's modern history.",
                  "The current era started in 2018 with a currency crisis, then accelerated after the unorthodox rate cuts of 2021. "
                  "Annual average inflation hit 72% in 2022, 54% in 2023, 59% in 2024 and 35% in 2025. The programme launched in mid-2023 "
                  "under Finance Minister Şimşek and Governor Karahan took annual CPI from a 75% peak in May 2024 to 31% by the end of "
                  "2025.",
                  "History suggests the last leg is the hardest. In the 2000s, getting from 45% to single digits took two to three years and "
-                 "needed a strong global tailwind. Turkey had no tailwind in 2026.",
+                 "was helped by a strong global economy. Turkey had no such support in 2026.",
              ]),
-             ("box", "Why it matters", [
-                 "Decades of high inflation leave deep indexation habits (rents, wages, services pricing) that keep inflation sticky long after the original shock is gone. That is exactly what the 2026 data shows.",
+             ("box", "Why this matters for 2026", [
+                 "Decades of high inflation leave deep indexation habits in rents, wages and services pricing, which keep inflation sticky long after the original shock has passed. The 2026 data fits that pattern.",
              ], "red"),
          ]),
 
     # ------------------------------------------------------------------ 3
     dict(tag="Türkiye · Inflation", toc="Disinflation hit a wall",
-         title="Disinflation hit a wall at 30%",
+         title="Disinflation stalled at around 30%",
          dek="Annual CPI was 30.9% at the end of 2025 and 30.1% in November 2026. Eleven months, less than one point of progress.",
          blocks=[
              ("img", "t_cpi_yoy"),
@@ -71,18 +71,18 @@ PAGES = [
                  "and spent 2026 between 29.7% and 32.6%. The policy rate (blue) followed it down until January, then stopped. The "
                  "orange dashed line is the most useful: three-month annualised inflation, compounded from monthly prints. It shows "
                  "the momentum underneath the headline.",
-                 "That momentum line tells two stories. In the war months it shot above 45%, driven by energy and the April price hikes. "
+                 "In the war months the momentum line shot above 45%, driven by energy and the April price hikes. "
                  "Since the summer it has come back down, and in November it was 24.5%. If that holds, headline inflation can fall "
                  "quickly in the first half of 2027 as the January and April 2026 spikes drop out of the annual figure.",
                  "Average monthly inflation in 2026 was 2.34%, actually higher than the 2.02% average from February to December 2025. "
                  "Services remain the problem. Mid-year, services inflation was close to 40% while core goods ran at about 17%. "
-                 "Rents, education and health are where indexation lives.",
+                 "Rents, education and health are where indexation is strongest.",
              ]),
          ]),
 
     # ------------------------------------------------------------------ 4
     dict(tag="Türkiye · Inflation", toc="Monthly prints and the January problem",
-         title="January resets and an April energy hit",
+         title="Monthly inflation: the January reset and the April energy shock",
          dek="Two months did most of the damage. Without January and April, 2026 would have looked like steady progress.",
          blocks=[
              ("img", "t_cpi_mom"),
@@ -100,7 +100,7 @@ PAGES = [
              ]),
              ("box", "What to watch in January 2027", [
                  "The size of the minimum wage increase relative to the 21% target for 2027. Anything well above it locks in another 4%+ January print.",
-                 "Administered price hikes (energy, tobacco, bridges and highways). These are policy choices and the cleanest signal of how serious Ankara is.",
+                 "Administered price hikes (energy, tobacco, bridges and highways). These are set by the government, so they show how far Ankara is willing to go on disinflation.",
              ], "red"),
          ]),
 
@@ -115,9 +115,9 @@ PAGES = [
                  "war had changed the picture and the forecast rose to 26%, with the interim target lifted to 24%. August took it to 28% "
                  "and November to 29.5%. November's actual print of 30.1% suggests the final number will land right on that forecast.",
                  "Further out, the November report put 2027 at 21% (it was 9% in February) and 2028 at 13.5%, with a path to 9% in 2029 "
-                 "and the 5% medium-term target after that. In plain terms, the end of high inflation has been pushed back by about "
+                 "and the 5% medium-term target after that. Compared with the February plan, the return to low inflation has slipped by about "
                  "two years.",
-                 "Forecast credibility matters because the programme relies on expectations. Former TCMB chief economist Hakan Kara "
+                 "Credibility matters here because the programme works through expectations. Former TCMB chief economist Hakan Kara "
                  "argued back in late 2025 that the original 16% target was unrealistic and should have been 22-26%. That turned out "
                  "to be close. When targets move this often, wage and price setters start ignoring them and look at past inflation "
                  "instead, which slows disinflation further.",
@@ -132,7 +132,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 6
     dict(tag="Türkiye · Monetary policy", toc="Real rates and the policy toolkit",
-         title="Real rates stayed positive, which is more than you can say for 2021",
+         title="The real policy rate stayed positive all year",
          dek="The ex-post real policy rate was 4.6% in November. Against three-month momentum it is closer to 9%.",
          blocks=[
              ("img", "t_real_rate"),
@@ -149,14 +149,14 @@ PAGES = [
                  "This matters for reading 2027. Markets expect cuts to restart around March. The TCMB can deliver cuts in the policy "
                  "rate while keeping effective funding tight, which is what we expect it to do.",
              ]),
-             ("box", "Bottom line", [
-                 "Policy has been tight enough to keep the lira stable and inflation from re-accelerating, not tight enough to bring it down quickly through a war.",
+             ("box", "Our view", [
+                 "Policy was tight enough to keep the lira stable and stop inflation from re-accelerating, but not tight enough to bring it down quickly during a war.",
              ], "red"),
          ]),
 
     # ------------------------------------------------------------------ 7
     dict(tag="Türkiye · Lira", toc="The crawling peg",
-         title="The lira fell 16%. In real terms it got stronger.",
+         title="The lira lost 16% against the dollar but gained in real terms",
          dek="USD/TRY rose by 1.0-2.0% almost every month, slower than prices. That gap is the core of the programme.",
          blocks=[
              ("img", "t_lira_real"),
@@ -170,14 +170,14 @@ PAGES = [
                  "core goods inflation did fall to the mid-teens. The cost is export competitiveness, which is why exporters keep "
                  "complaining, and a steady drain on reserves whenever confidence wobbles.",
                  "USD/TRY ended 2025 at 42.95, closed June at 46.64, crossed 50 in November and was 51.21 on 11 December. The monthly "
-                 "moves never exceeded 2%, even in March and September. For a year with a war and a fund crisis, that is a remarkably "
-                 "boring chart, and boring is the point.",
+                 "moves never exceeded 2%, even in March and September. For a year with a war and a fund crisis, that is a very "
+                 "stable chart, which is what the central bank was aiming for.",
              ]),
          ]),
 
     # ------------------------------------------------------------------ 8
     dict(tag="Türkiye · Carry", toc="Carry trade P&L",
-         title="The carry trade paid 18% in dollars",
+         title="Carry trade: an 18% return in dollars",
          dek="Holding lira cash at the policy rate returned about 18.3% in USD terms from January to 11 December, versus 3.5% for dollar cash.",
          blocks=[
              ("img", "t_carry"),
@@ -193,7 +193,7 @@ PAGES = [
                  "is now one of the main things the TCMB manages. In November, part of the jump in bond yields came from foreign "
                  "investors selling local bonds.",
              ]),
-             ("box", "The risk in this chart", [
+             ("box", "Risks", [
                  "Carry trades make small, steady gains and occasionally large losses. Turkey's history includes several sudden devaluations (2018, 2021, March 2025). The steady line above is a product of policy, and policy can change.",
                  "In our bear case for 2027 the lira falls about 40%, which would wipe out more than two years of carry in one go.",
              ], "red"),
@@ -201,12 +201,12 @@ PAGES = [
 
     # ------------------------------------------------------------------ 9
     dict(tag="Türkiye · Reserves", toc="Reserves: the shock absorber",
-         title="Reserves took the hit: $78bn off the peak",
+         title="Reserves fell $78bn from the January peak",
          dek="Gross reserves hit a record $218bn on 30 January. By 4 December they were $140bn, and net reserves excluding swaps were roughly zero.",
          blocks=[
              ("img", "t_reserves"),
              ("cols", [
-                 "Two things drove the fall. The first is gold. The TCMB holds a large share of its reserves in gold, so when the gold "
+                 "The fall had two causes. The first is gold. The TCMB holds a large share of its reserves in gold, so when the gold "
                  "price fell 35% from peak to trough, reported reserves dropped mechanically. Gold holdings were worth $116.9bn at the "
                  "end of 2025 and $85.8bn in early December.",
                  "The second is real selling. Foreign currency assets fell from about $77bn to $46.9bn as the central bank used FX to "
@@ -225,7 +225,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 10
     dict(tag="Türkiye · External balance", toc="Current account and the energy bill",
-         title="The war cost Turkey about $14bn in energy. The current account held up anyway.",
+         title="The war added about $14bn to the energy bill, but the current account held up",
          dek="Rolling 12-month deficit peaked at $41.3bn in August and has improved for two months, helped by four straight monthly surpluses.",
          blocks=[
              ("img", "t_ca"),
@@ -234,7 +234,7 @@ PAGES = [
                  "40% higher. Our rule of thumb assumes the energy bill moves at 0.75 times the oil price, since gas contracts are "
                  "partly oil-linked and lagged. That gives an extra cost of roughly $14bn for 2026, very close to Ember's independent "
                  "estimate of $14bn. In monthly terms, energy imports went from $5.0bn in February to $6.7bn in September.",
-                 "The surprise is that the current account did not blow out. The 12-month deficit went from $35.4bn in February to a "
+                 "Even so, the current account deficit stayed contained. The 12-month deficit went from $35.4bn in February to a "
                  "peak of $41.3bn in August, then eased to $38.4bn by October. July through October all posted monthly surpluses, "
                  "helped by tourism (arrivals in the first ten months were only about 2% below 2025, and visitors from Iran barely "
                  "fell), and weak domestic demand cutting non-energy imports.",
@@ -253,7 +253,7 @@ PAGES = [
          blocks=[
              ("img", "t_cds"),
              ("cols", [
-                 "The CDS path reads like a timeline of the year. It fell to about 204bp in January, when Turkey was one of the most "
+                 "CDS moved with each event of the year. It fell to about 204bp in January, when Turkey was one of the most "
                  "popular emerging market stories. The war pushed it to 262bp by early March and a 52-week high of 311bp at the start "
                  "of April. Hopes of a US-Iran deal brought it back to 225bp by mid-June and 217bp in late August, the lowest since "
                  "February.",
@@ -264,14 +264,14 @@ PAGES = [
                  "A rating upgrade cycle was one of the bull arguments at the start of the year. That now looks like a 2027 or 2028 "
                  "story at best, conditional on reserves rebuilding.",
              ]),
-             ("box", "Read-across", [
-                 "CDS around 280bp is still well below the 700bp seen around the 2023 election. The market is pricing a rough patch, not a return to crisis.",
+             ("box", "Context", [
+                 "CDS around 280bp is still well below the 700bp seen around the 2023 election. Markets are pricing a difficult period rather than a new crisis.",
              ], "red"),
          ]),
 
     # ------------------------------------------------------------------ 12
     dict(tag="Türkiye · Local bonds", toc="Local bonds: the curve speaks",
-         title="Local bonds are telling the TCMB: not so fast",
+         title="Local bond yields rose while the policy rate fell",
          dek="The 10-year yield rose from 28.7% to a record 36.7% in November while the policy rate fell. That is a vote on credibility.",
          blocks=[
              ("img", "t_yields"),
@@ -287,7 +287,7 @@ PAGES = [
                  "the 36% rate reflects the true cost of money, which ties back to the corridor and funding costs. Long-end yields near "
                  "37% say investors want compensation for the risk that disinflation stalls again.",
              ]),
-             ("box", "Opportunity or warning?", [
+             ("box", "Two ways to read it", [
                  "If our base case is right and inflation falls to around 23% by end-2027, a 37% 10-year yield is a real yield above 10%, which is very attractive for local investors.",
                  "If the bear case hits, those yields go higher still. Duration in TL is the purest bet on the programme's success.",
              ], "red"),
@@ -295,7 +295,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 13
     dict(tag="Türkiye · Equities", toc="BIST 100: the round trip",
-         title="BIST 100: a record January, a lost second half",
+         title="BIST 100: a record January, then a weak second half",
          dek="The index rose 13.2% in the first 12 sessions, finished June up 25%, then gave all of it back and more.",
          blocks=[
              ("img", "t_bist_path"),
@@ -315,7 +315,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 14
     dict(tag="Türkiye · Equities", toc="Real and dollar returns",
-         title="Same index, three very different years",
+         title="BIST 100 returns in TL, real and dollar terms",
          dek="Down 4.3% in lira. Down 19.7% in dollars. Down 25.8% after inflation. Which number you look at decides whether 2026 was bad or terrible.",
          blocks=[
              ("img", "t_bist_three"),
@@ -331,14 +331,14 @@ PAGES = [
                  "spring of 2025, and if the TCMB restarts cuts in the first quarter as the market expects, banks and domestic cyclicals "
                  "are the obvious beneficiaries.",
              ]),
-             ("box", "Investor lesson", [
+             ("box", "Note for investors", [
                  "Always look at Turkish assets in real and dollar terms together. The nominal index flatters every year with high inflation and hides most losses.",
              ], "red"),
          ]),
 
     # ------------------------------------------------------------------ 15
     dict(tag="Türkiye · Fund crisis", toc="The September fund crisis",
-         title="The fund crisis: 131 funds, 455,000 investors, one bad week",
+         title="The September fund crisis: 131 funds, about 455,000 investors",
          dek="Redemption defaults at two asset managers in mid-September turned into a run on money market funds worth almost TRY 800bn.",
          blocks=[
              ("img", "t_mmf"),
@@ -355,7 +355,7 @@ PAGES = [
                  "yields jumped and CDS rose above 250bp. Interim payments to investors started in October, with money market funds "
                  "first in line.",
              ]),
-             ("box", "Why it matters beyond the headlines", [
+             ("box", "Longer-term effects", [
                  "Money market funds had become the default savings product for Turkish households. A loss of trust there pushes savings back toward dollars and gold, which works against the whole programme.",
                  "Regulatory tightening (new free-float rules, valuation and liquidity limits) is the right response, but it will slow the fund industry's growth in 2027.",
              ], "red"),
@@ -363,12 +363,12 @@ PAGES = [
 
     # ------------------------------------------------------------------ 16
     dict(tag="Türkiye · Growth", toc="Growth: slow but steady",
-         title="Growth slowed but never broke",
+         title="Growth slowed but stayed positive",
          dek="GDP grew 3.0% in Q3 2026, beating the 2.7% consensus. Turkey has now grown for 25 consecutive quarters.",
          blocks=[
              ("img", "t_gdp"),
              ("cols", [
-                 "Given everything else on these pages, growth is the quiet success. After 3.7% in 2025, the economy slowed to 2.6% in "
+                 "Growth held up better than most other indicators. After 3.7% in 2025, the economy slowed to 2.6% in "
                  "Q1 and 2.2% in Q2 2026 (revised), then picked up to 3.0% in Q3. Quarter on quarter, seasonally adjusted growth was "
                  "0.6%. Nominal GDP in Q3 was $491.8bn.",
                  "The composition is less flattering. Agriculture grew 19% year on year in Q3, recovering from the frost and drought "

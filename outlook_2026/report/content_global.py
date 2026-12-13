@@ -6,38 +6,38 @@ PAGES = [
     divider("01", "Global Markets",
             "A war that shut the world's most important oil chokepoint, a new Fed chair who ended up hiking, "
             "the biggest IPO in history, the biggest gold crash in decades and an AI trade that finally got asked for receipts. "
-            "Here is what happened, what the data says about it, and what we think comes next.",
+            "This section goes through the year asset by asset, with the numbers behind each move and our view for 2027.",
             toc="Global Markets"),
 
     # ------------------------------------------------------------------ 1
     dict(tag="The year in one chart", toc="2026 in one chart",
-         title="Oil won. Almost everything else got a bruise.",
+         title="2026 returns: oil up, most other assets down",
          dek="If you only look at one page, make it this one. Twelve months ago the consensus trade was lower rates, "
              "a weaker dollar, higher gold and more AI. By December, three of those four had flipped.",
          blocks=[
              ("img", "g_scoreboard"),
              ("cols", [
-                 "The scoreboard is a strange mix. The S&P 500 is up a modest 3.2% for the year, which sounds boring until you remember "
+                 "The S&P 500 is up 3.2% for the year. That looks like a quiet year on paper, but "
                  "it was up more than 14% in early October and then gave back almost everything in a seven-session AI sell-off. Japan "
                  "(+18.4%), Canada (+11.3%) and the UK (+10.5%) did better, mostly because they are full of banks, miners and energy "
                  "companies rather than chip designers.",
-                 "Physical Brent is the outlier at the top. The EIA spot series we use is up about 65% on the year, and it traded far above "
+                 "Physical Brent sits at the top. The EIA spot series we use is up about 65% on the year, and it traded far above "
                  "the futures curve for most of the war because cargoes that could actually be delivered were scarce. At the bottom sit "
                  "the things that had the best 2025: Bitcoin (-32%), gold (-12% after a 35% peak-to-trough fall) and, for Turkish "
                  "investors, BIST 100 in dollar terms (-19.7%).",
-                 "The dollar deserves a mention. Our equal-weight index against six majors fell 9% in 2025 and everybody wrote the "
-                 "obituary. It is up 6.1% in 2026 and roughly 9% from its late-January low. Wars and rate hikes are still very good for the "
+                 "Then the dollar. Our equal-weight index against six majors fell 9% in 2025, and many forecasters expected the decline "
+                 "to continue. Instead it is up 6.1% in 2026 and roughly 9% from its late-January low, supported by the war and higher US rates. "
                  "greenback, de-dollarisation headlines notwithstanding.",
              ]),
-             ("box", "What it means", [
-                 "2026 was a <b>supply shock year</b>, not a demand boom. That is why inflation, yields and the dollar rose together while risk assets struggled.",
+             ("box", "Summary", [
+                 "The driver was a <b>supply shock</b> (oil), which is why inflation, yields and the dollar rose together while risk assets struggled.",
                  "The assets that were priced for perfection in January (gold, crypto, AI leaders) took the biggest hits once real rates moved up.",
              ]),
          ]),
 
     # ------------------------------------------------------------------ 2
     dict(tag="Timeline", toc="What happened, month by month",
-         title="Twelve months, five regime changes",
+         title="2026 month by month",
          dek="Markets did not have one story in 2026. They had five, and each one arrived before the previous one had finished.",
          blocks=[
              ("table", lambda: T([
@@ -52,7 +52,7 @@ PAGES = [
                  ["Nov", "Jensen Huang resigns as Nvidia CEO (12 Nov). Anthropic's $81bn IPO (18 Nov). S&P 500 enters correction (20 Nov). Gold hits a 14-month low. Brent falls ~20% on the month.", "AI reckoning"],
                  ["Dec", "Fed hikes again to 4.00-4.25% (9 Dec) and pencils in two more for 2027. TCMB holds at 36%. US House votes to curb the Iran war; Brent drops below $85.", "Repricing 2027"],
              ], ["Month", "What happened", "Regime"])),
-             ("p", "The pattern we keep coming back to: every time markets priced a resolution (June, the first half of August, early "
+             ("p", "Each time markets priced a resolution (June, the first half of August, early "
                    "December), the war or the inflation data pushed back. That kept term premia high and made 2026 the first year since "
                    "2022 where bonds and stocks fell together for long stretches."),
              ("box", "Reading guide", [
@@ -70,7 +70,7 @@ PAGES = [
          blocks=[
              ("img", "g_cpi_10y_real"),
              ("cols", [
-                 "We built this chart straight from the BLS CPI-U index and the Fed's H.15 10-year series. Two things stand out. First, "
+                 "The chart uses the BLS CPI-U index and the Fed's H.15 10-year series. First, "
                  "headline inflation turned up in March, right after the war started, and peaked at 4.2% in May before settling "
                  "around 3.7%. Second, the real 10-year yield (nominal yield minus trailing CPI) stayed positive the whole time, ending "
                  "near 1.3%. In 2022 real yields were deeply negative. That difference matters for everything that follows, from gold to "
@@ -82,15 +82,15 @@ PAGES = [
                  "yet unemployment dropped to 4.0% because participation slipped to 61.8%. Lower immigration means the economy needs "
                  "fewer new jobs to keep unemployment steady, which is one reason the Fed is comfortable hiking into weak payroll prints.",
              ]),
-             ("box", "Our take", [
-                 "Headline inflation is an <b>oil story</b>; core PCE at 3.3% is the part that worries the Fed. The SEP still has core at 2.7% at the end of 2027, above target for a seventh year.",
-                 "Positive real yields are back as a constraint. Anything that only works with free money (long-duration growth, gold-as-momentum, crypto) had a hard year, and that is not a coincidence.",
+             ("box", "Our view", [
+                 "Most of the headline move came from oil. Core PCE at 3.3% is what keeps the Fed uneasy, and the SEP still has core at 2.7% at the end of 2027, above target for a seventh year.",
+                 "Real yields are positive again. The assets that depended most on cheap money (long-duration growth stocks, momentum-driven gold, crypto) were also the ones that struggled most in 2026.",
              ]),
          ]),
 
     # ------------------------------------------------------------------ 4
     dict(tag="Macro · Oil pass-through", toc="How much oil explains",
-         title="How much of the inflation spike was oil? Most of it.",
+         title="Oil explains most of the rise in US inflation",
          dek="A simple regression of US CPI on Brent's year-on-year change since 2000 does a surprisingly good job of explaining 2026.",
          blocks=[
              ("img", "g_oil_cpi"),
@@ -119,16 +119,16 @@ PAGES = [
              ("img", "g_fed_path"),
              ("cols", [
                  "The Fed started 2026 at 3.50-3.75% after three cuts in late 2025, and markets priced two more cuts for the year. Kevin "
-                 "Warsh was nominated in January and sworn in on 22 May. Plenty of people assumed he would deliver the cuts the White "
+                 "Warsh was nominated in January and sworn in on 22 May. Many expected him to deliver the cuts the White "
                  "House wanted. Instead, with PCE inflation running at 3.7% by July, he used Jackson Hole to tell markets the committee had "
                  "\"work to do\" and hiked on 16 September, the first increase since July 2023. A second hike followed on 9 December, "
                  "taking the range to 4.00-4.25%. Both votes were unanimous.",
                  "The December projections are hawkish. The median sees two more hikes in 2027, and 8 of the 18 participants want three. "
                  "Core PCE for 2027 was revised up to 2.7%, growth for 2026 up to 2.9%, and the longer-run neutral rate moved up to 3.4%. "
-                 "That last number is the quiet headline: the Fed now thinks the resting point for rates is almost a full point above the "
+                 "We think that last change gets too little attention: the Fed now puts the long-run level of rates almost a full point above the "
                  "pre-2020 world.",
              ]),
-             ("box", "What we think the market is missing", [
+             ("box", "Where we differ from market pricing", [
                  "Futures price 2 to 3 hikes in 2027, roughly the dots. We think <b>one</b> is more likely if oil stays below $90, because base effects will do a lot of the work by mid-year.",
                  "The risk is the other way if the labour market keeps shrinking supply (immigration) rather than demand. Then wages hold up and the Fed keeps going.",
              ]),
@@ -153,20 +153,20 @@ PAGES = [
                  "The Bank of Japan's move to 1.25% on 18 September is the one we would watch most closely. With USD/JPY around 160 "
                  "in early December and Japanese yields rising, the yen carry trade that financed a lot of global risk-taking is "
                  "getting more expensive to run. It does not need to unwind fast to matter; it just needs to stop growing.",
-                 "Turkey's central bank is the exception, and Part 2 explains why. Short version: it cut 100bp in January, paused when the "
+                 "Turkey's central bank went the other way (details in Part 2): it cut 100bp in January, paused when the "
                  "war hit, cut another 100bp in October and held in December. In a world of rising real rates that is a bold choice, and "
                  "local bonds are pricing it accordingly.",
              ]),
              ("box", "Why it matters for portfolios", [
-                 "Rate differentials, not growth, drove most FX moves in 2026. The dollar rose on days the 2-year yield rose and barely moved otherwise.",
+                 "Most FX moves in 2026 followed rate differentials more than growth. The dollar rose on days the 2-year yield rose and barely moved otherwise.",
                  "When several big central banks tighten at once, global liquidity shrinks. That showed up in the most speculative corners first: crypto (-32%) and gold futures positioning.",
              ]),
          ]),
 
     # ------------------------------------------------------------------ 7
     dict(tag="FX", toc="The dollar's comeback",
-         title="The dollar's obituary was premature",
-         dek="After its worst year since 2003, the greenback rallied 9% from its January low. Wars and rate hikes still work.",
+         title="The dollar recovered in 2026",
+         dek="After its worst year since 2003, the greenback rallied 9% from its January low. War and higher US rates both supported it.",
          blocks=[
              ("img", "g_dollar"),
              ("cols", [
@@ -177,7 +177,7 @@ PAGES = [
                  "First, a safe-haven bid in March and April when oil spiked. Second, and more durably, rate differentials: from the "
                  "January low to early October the US 2-year yield rose 1.3pp and the dollar followed. The yen was the weakest major, "
                  "trading near 160 per dollar in December despite the BoJ hike.",
-                 "This is worth holding next to the de-dollarisation story in section 8. Central banks are diversifying their reserves at "
+                 "Keep this in mind when reading the de-dollarisation pages in section 8. Central banks are diversifying their reserves at "
                  "the margin. But in a crisis, the world still runs to dollars, and in a hiking cycle it still pays you to hold them.",
              ]),
              ("box", "2027 view", [
@@ -188,7 +188,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 8
     dict(tag="Geopolitics · Oil", toc="Hormuz: the largest oil shock on record",
-         title="Hormuz: the largest supply disruption the oil market has seen",
+         title="Hormuz: the largest oil supply disruption on record",
          dek="On 28 February the US and Israel launched strikes on Iran. Within days, tanker traffic through the Strait of Hormuz fell by more than 90%.",
          blocks=[
              ("img", "g_brent_2026"),
@@ -209,7 +209,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 9
     dict(tag="Geopolitics · Oil", toc="Three oil shocks compared",
-         title="Same opening move as 1990. Very different second act.",
+         title="2026 compared with the 1990 and 2022 oil shocks",
          dek="We lined up the three big modern oil shocks on the same clock. 2026 rose like 1990 but refused to come back down.",
          blocks=[
              ("img", "g_oil_shocks"),
@@ -224,7 +224,7 @@ PAGES = [
                  "back within six months. In 2026 the supply actually disappeared. Two hundred trading days after the first strike, "
                  "physical Brent was still 42% above its pre-war level, while the 1990 and 2022 episodes were 14% and 25% below.",
                  "That persistence is what turned an oil spike into a monetary policy event. A two-month spike gets looked through. "
-                 "A ten-month one feeds into transport, food and wages, which is exactly what pushed the Fed, ECB and BoJ to hike in "
+                 "A ten-month one feeds into transport, food and wages, and that is what pushed the Fed, ECB and BoJ to hike in "
                  "September.",
              ]),
              ("box", "Geopolitical risk map for 2027", [
@@ -237,15 +237,15 @@ PAGES = [
 
     # ------------------------------------------------------------------ 10
     dict(tag="Volatility", toc="Volatility: calm average, violent bursts",
-         title="Volatility: a calm average hiding three violent bursts",
+         title="Volatility: low on average, with three sharp spikes",
          dek="The median VIX in 2026 (17.7) was barely higher than in 2025 (17.2). The distribution is what changed.",
          blocks=[
              ("img", "g_vix"),
              ("cols", [
-                 "If you only looked at averages you would think 2026 was a quiet year. The VIX closed above 20 on just 24% of trading "
+                 "Judged by averages, 2026 was a fairly calm year. The VIX closed above 20 on just 24% of trading "
                  "days. But the spikes were sharp and tied to specific events: the war in March, the August-September rate scare and the "
                  "November AI sell-off, when the VIX closed at 35.9 on 20 November, its high for the year.",
-                 "The November episode is the interesting one. It was not a macro shock. It was a crowded-positioning event: Nvidia's CEO "
+                 "November stands out because the trigger came from inside the market rather than from macro data. Positioning was crowded: Nvidia's CEO "
                  "resigned on 12 November, Anthropic listed on 19 November, and the next day the S&P 500 fell 3.7% for its seventh "
                  "straight loss. BNP Paribas called it panic selling. With AI stocks responsible for roughly two-thirds of S&P 500 "
                  "returns as of October, trouble in one theme became trouble for the whole index.",
@@ -259,7 +259,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 11
     dict(tag="Equities", toc="S&P 500: the year it turned",
-         title="A good year that became a coin flip in six weeks",
+         title="S&P 500: from a record high to a correction in seven weeks",
          dek="The S&P 500 hit a record 7,819 on 6 October. Seven weeks later it closed at 6,910, an 11.6% drop, and nearly all of 2026's gain was gone.",
          blocks=[
              ("img", "g_spx_2026"),
@@ -267,14 +267,14 @@ PAGES = [
                  "The year had three acts. A strong start (first-quarter earnings grew close to 28% year on year), a sharp war shock in "
                  "March and April, then a long grind higher into October on the back of AI capex and earnings that kept beating. In "
                  "early October the index was up more than 14% for the year.",
-                 "Then the AI trade turned on itself. Rising yields, a CEO exit at the world's most valuable chipmaker and a record IPO "
+                 "Then the AI trade reversed. Rising yields, a CEO exit at the world's most valuable chipmaker and a record IPO "
                  "that soaked up $81bn of fresh supply arrived in the same month. The index fell 8.6% in the week to 20 November alone. "
                  "It has bounced since and sits about 9.6% below the record at 7,066 on 11 December, up 3.2% year to date.",
                  "How unusual is a 10% drawdown? Using Shiller's monthly data back to 1871, we found 48 occasions when the monthly "
                  "average first fell more than 10% below its prior high. The median return over the following 12 months was just +0.9%, and "
                  "only 52% of those episodes were positive a year later. Corrections are normal; the follow-through is a coin flip.",
              ]),
-             ("box", "What this tells us", [
+             ("box", "Our view", [
                  "Corrections are not automatically buying opportunities. The ones that ended well (2018, 2020, 2025) had the Fed cutting. This one has the Fed hiking.",
              ]),
          ]),
@@ -300,7 +300,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 13
     dict(tag="Equities · Long-term returns", toc="What CAPE says about the next decade",
-         title="At this starting point, history says: don't expect much",
+         title="What starting valuations imply for the next ten years",
          dek="We regressed 10-year forward real returns on starting CAPE for 1,632 monthly observations. Today's valuation points to under 1% a year after inflation.",
          blocks=[
              ("img", "g_cape_fwd"),
@@ -316,7 +316,7 @@ PAGES = [
                  "10-year Treasury yielding close to 5%. For the first time since before the financial crisis, the bond is the asset "
                  "with the higher expected return in our framework.",
              ]),
-             ("box", "Caveats, honestly", [
+             ("box", "Limitations", [
                  "Overlapping windows inflate the apparent precision. Treat the band as a rough guide, not a confidence interval.",
                  "Only 2016 and earlier starting points have a full 10-year forward window, so the most recent high-CAPE era is under-represented.",
              ]),
@@ -324,7 +324,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 14
     dict(tag="Equities · Risk premium", toc="Excess CAPE yield",
-         title="Stocks pay you less than 1 point over real bonds",
+         title="The equity risk premium is below 1 point",
          dek="The excess CAPE yield compares the earnings yield with the real yield on bonds. At 0.9pp it sits in the bottom 16% of its history.",
          blocks=[
              ("img", "g_ecy"),
@@ -335,12 +335,12 @@ PAGES = [
                  "Today that premium is 0.9 percentage points. It was briefly negative in 2000, ran at 3 to 6 points through most of the "
                  "2010s when bond yields were pinned near zero, and has been sliding since 2021 as real yields rose. The 2026 hikes "
                  "pushed it lower still.",
-                 "This is the cleanest way to see why the market reacted so badly to the September and December hikes. When the premium "
+                 "It also helps explain why the market reacted so badly to the September and December hikes. When the premium "
                  "is thin, small changes in real yields matter a lot. A 50bp rise in real yields wipes out more than half of what equities "
                  "offer over bonds at current prices.",
              ]),
-             ("box", "So what", [
-                 "We do not think this signals an imminent crash; the premium was thin for years in the 1990s. It does mean equity returns in 2027 depend almost entirely on <b>earnings growth</b>, not multiple expansion.",
+             ("box", "Implications", [
+                 "A thin premium has lasted for years before (most of the 1990s), so we do not read it as a crash signal. For 2027 it means equity returns will have to come from <b>earnings growth</b> rather than higher multiples.",
                  "Diversification into bonds finally pays. A 60/40 portfolio has a better expected risk-adjusted return than at any point in the last 15 years.",
              ]),
          ]),
@@ -357,9 +357,9 @@ PAGES = [
                  "about $25bn that its CFO attributed to higher memory chip prices. Alphabet moved its range up twice; Meta lifted its "
                  "budget to $125-145bn. Moody's, which also counts Oracle and CoreWeave, now sees $785bn this year and close to $1tn in "
                  "2027.",
-                 "There is real demand behind the money. Google Cloud's backlog passed $460bn in the first quarter. Microsoft's AI revenue "
+                 "Demand is real. Google Cloud's backlog passed $460bn in the first quarter. Microsoft's AI revenue "
                  "run-rate grew 123% year on year to $37bn. Hyperscalers added around $700bn of remaining performance obligations in two "
-                 "quarters. This is not 1999, where much of the spending was by companies with no revenue.",
+                 "quarters. In 1999 a lot of the spending came from companies with no revenue at all; today it comes from the most profitable firms in the market.",
                  "The worry is the gap between spending and free cash flow. Outside Meta, the big spenders all reported falling free "
                  "cash flow early in the year, and the market started punishing capex raises that came without a clear monetisation story. "
                  "In July Microsoft and Amazon rallied on their numbers while Meta fell almost 10%.",
@@ -368,7 +368,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 16
     dict(tag="AI · Markets", toc="Anthropic, Nvidia and concentration risk",
-         title="The AI trade gets asked for receipts",
+         title="AI: the market starts asking about returns",
          dek="November gave us the largest IPO ever and the exit of the industry's most famous CEO in the same week.",
          blocks=[
              ("kpis", [("$81.3bn", "Anthropic IPO proceeds, the largest ever (18 Nov)", ""),
@@ -383,12 +383,12 @@ PAGES = [
                  "A week earlier, on 12 November, Nvidia announced that Jensen Huang had resigned as CEO after 33 years, following an "
                  "independent board investigation. CFO Colette Kress became interim CEO. For a stock that is the single largest weight "
                  "in the S&P 500, key-person risk turned into index risk overnight.",
-                 "Put together, November was the month investors stopped treating AI as one trade. Companies with clear revenue (cloud "
+                 "After November, investors started separating AI stocks by business model. Companies with clear revenue (cloud "
                  "providers with backlogs) held up better than those whose story depends on capex continuing to grow forever (parts of "
                  "the chip and power supply chain).",
              ]),
              ("box", "Our 2027 AI framework", [
-                 "<b>Watch the ratio</b>, not the headline: hyperscaler capex divided by cloud plus AI revenue. If that ratio stops rising in 2027, the build-out is earning its keep.",
+                 "<b>Capex to revenue</b>: hyperscaler capex divided by cloud plus AI revenue. If that ratio stops rising in 2027, the spending is starting to pay for itself.",
                  "<b>Concentration</b> is the portfolio risk. When two-thirds of index returns come from one theme, an equal-weight or value tilt is cheap insurance.",
                  "<b>Supply</b>: SpaceX and Anthropic alone added more than $150bn of new equity in 2026. More AI listings in 2027 would add to that.",
              ]),
@@ -396,7 +396,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 17
     dict(tag="Gold", toc="Gold: anatomy of a crash",
-         title="Gold's crash: from $5,478 to $3,539 in ten months",
+         title="Gold fell from $5,478 to $3,539 in ten months",
          dek="Gold had its best year since 1979 in 2025, set a record close on 29 January 2026, then fell 35% at the worst point.",
          blocks=[
              ("img", "g_gold_peaks"),
@@ -417,7 +417,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 18
     dict(tag="Gold · Real terms", toc="Real gold and real yields",
-         title="Gold is cheaper, not cheap",
+         title="Gold is cheaper than in January, but still expensive by history",
          dek="Even after the crash, gold in today's dollars is about 30% above the 1980 peak. And its link to real yields has changed sign.",
          blocks=[
              ("imgs", "g_gold_real", "g_gold_beta"),
@@ -440,7 +440,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 19
     dict(tag="Gold · Central banks", toc="Central banks kept buying",
-         title="Central banks bought the dip, at the fastest pace in two years",
+         title="Central bank gold buying rose to a two-year high",
          dek="Official sector purchases hit 321 tonnes in Q3 2026, up 42% on a year earlier, while speculators were selling.",
          blocks=[
              ("img", "g_cb_gold"),
@@ -453,7 +453,7 @@ PAGES = [
                  "Poland and China led reported purchases, and the People's Bank of China added 23 tonnes in September and 26 tonnes "
                  "in October.",
                  "Buying started the year slowly while prices were at records and accelerated as prices fell. That is the behaviour of a "
-                 "long-term reserve manager, not a momentum trader, and it is the main reason we think the 2026 low is more likely a "
+                 "long-term reserve manager rather than a trader chasing momentum, and it is the main reason we think the 2026 low is more likely a "
                  "floor than a waypoint.",
              ]),
              ("box", "Turkey angle", [
@@ -463,7 +463,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 20
     dict(tag="De-dollarisation", toc="De-dollarisation: signal vs noise",
-         title="De-dollarisation is a slow drift, not a run",
+         title="De-dollarisation is happening slowly",
          dek="The dollar's share of world FX reserves was 56.7% in Q2 2026. It was about 72% in 2001. The direction is clear; the speed is not dramatic.",
          blocks=[
              ("img", "g_cofer"),
@@ -500,8 +500,8 @@ PAGES = [
                  ["Energy trade moves off the dollar", "Open", "War reshaped Gulf flows and Russia sanctions were eased; invoicing data lags"],
              ], ["Claim", "2026 verdict", "Evidence"])),
              ("cols", [
-                 "The honest conclusion is less exciting than most headlines. There is a genuine, slow move away from dollar reserves, "
-                 "mostly into euros and gold, driven by sanctions risk more than economics. There is no sign yet of the dollar losing its "
+                 "Our conclusion is more modest than most headlines. Reserves are moving away from the dollar slowly, "
+                 "mostly into euros and gold, driven by sanctions risk more than economics. We see no sign yet of the dollar losing its "
                  "role in trade, funding or as the asset people run to when things break.",
                  "For investors the practical takeaway is that gold now has a structural buyer that did not exist before 2022, and that "
                  "the dollar can still rally hard in shocks. A portfolio that assumes a one-way dollar decline got punished in 2026.",
@@ -510,13 +510,13 @@ PAGES = [
                  "The dollar share of reserves falling below 55% <b>while the dollar is rising</b>. That would rule out valuation effects and show genuine selling.",
                  "A major Gulf producer pricing a meaningful share of oil exports in a currency other than the dollar on a lasting basis.",
                  "Foreign official holdings of US Treasuries falling in a year when the US economy is outperforming.",
-                 "None of these happened in 2026. Until one does, we treat de-dollarisation as a slow trend to own through gold, not a crash to trade.",
+                 "None of these happened in 2026. Until one does, we treat de-dollarisation as a slow trend best expressed through gold.",
              ]),
          ]),
 
     # ------------------------------------------------------------------ 22
     dict(tag="Other assets", toc="Crypto, commodities, international equities",
-         title="The rest of the map: crypto, commodities, the world ex-US",
+         title="Crypto, commodities and non-US equities",
          dek="Bitcoin had its worst year since 2022. International equities beat the US for a second year. Gas barely moved.",
          blocks=[
              ("kpis", [("-32%", "Bitcoin YTD (1 Dec), about $61k; -23% in November alone", "r"),
@@ -528,14 +528,14 @@ PAGES = [
                    "a soft 2025, never got going, and fell 23% in November as the Fed hiked and the AI trade cracked. A major exchange "
                    "breach and quantum-security worries did not help. At about $61k it is down 32% for the year. Standard Chartered had "
                    "a $150k target for 2026 as late as December 2025. We would not read this as the end of crypto, but it settles the "
-                   "\"digital gold\" debate for now: in 2026 it behaved like a leveraged Nasdaq."),
+                   "\"digital gold\" argument for now: in 2026 it traded more like a high-beta tech stock than a safe haven."),
              ("h2", "International equities"),
              ("p", "Non-US markets beat the S&P 500 again. Japan led as higher rates helped banks and a weak yen helped exporters. "
                    "Emerging markets were split: AI hardware exporters like South Korea and Taiwan had strong runs early in the year "
                    "and suffered in November, while energy importers took the oil hit. Higher energy prices hurt Europe and Asia more "
                    "than the US, which is now a net energy exporter."),
              ("h2", "Natural gas and the rest"),
-             ("p", "The US gas price was the dog that did not bark: Henry Hub averaged about $3.39 in 2026, slightly below 2025, because "
+             ("p", "US natural gas barely reacted: Henry Hub averaged about $3.39 in 2026, slightly below 2025, because "
                    "US supply is domestic. The pain was in Europe and Asia, where damage to Qatari LNG infrastructure pushed a "
                    "promised wave of new supply back by about two years, according to the IEA. Copper broke above $14,000 a tonne in "
                    "January before getting caught in the metals sell-off."),
@@ -575,8 +575,8 @@ PAGES = [
 
     # ------------------------------------------------------------------ 24
     dict(tag="Outlook · Long-term assumptions", toc="10-year return assumptions",
-         title="Our 10-year assumptions: bonds are back",
-         dek="In the spirit of the big banks' long-term capital market assumptions, here is our own version built only from the data in this report.",
+         title="Our 10-year return assumptions",
+         dek="Large asset managers publish long-term capital market assumptions every year. This is a simpler version built only from the data in this report.",
          blocks=[
              ("table", lambda: T([
                  ["US large-cap equities", "3.3%", "CAPE regression at 38.3 gives 0.8% real, plus 2.5% inflation"],
@@ -603,7 +603,7 @@ PAGES = [
 
     # ------------------------------------------------------------------ 25
     dict(tag="Outlook · Checklist", toc="What we're watching in 2027",
-         title="The 2027 dashboard: ten things that will tell us we're wrong",
+         title="The 2027 dashboard: what would change our view",
          dek="Scenarios are only useful if you know what would make you switch between them. These are our triggers.",
          blocks=[
              ("table", lambda: T([

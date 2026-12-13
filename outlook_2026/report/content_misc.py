@@ -33,25 +33,25 @@ FRONT = [
     {"raw": cover},
     {"raw": toc},
     dict(tag="Executive summary", toc="Executive summary",
-         title="Ten things we learned in 2026",
+         title="Ten takeaways from 2026",
          dek="Every figure below was either calculated in our own Python code or taken from an official source "
-             "listed in the appendix. If it can't be checked, it isn't in here.",
+             "listed in the appendix. Sources are listed at the end.",
          blocks=[
              ("kpis", [("3.7%", "US CPI, Nov 2026 (2.7% in Dec 2025)", "o"),
                        ("4.25%", "Fed funds upper bound after two hikes", ""),
                        ("-35%", "Gold, record close to November low", "r"),
                        ("30.1%", "Turkey CPI, Nov 2026", "r")]),
              ("html", "<ol style='padding-left:5mm;margin:0'>"
-              "<li><p><b>It was a supply-shock year.</b> The US-Israel war with Iran from 28 February caused the largest oil supply "
+              "<li><p><b>Oil supply drove the year.</b> The US-Israel war with Iran from 28 February caused the largest oil supply "
               "disruption on record. Physical Brent rose 94% in 25 trading days and was still 42% above its pre-war level 200 days later. "
-              "That persistence is what separates 2026 from 1990 and 2022.</p></li>"
+              "That persistence is the main difference from 1990 and 2022.</p></li>"
               "<li><p><b>Oil explains most of the inflation rebound.</b> Our regression says +10% Brent adds 0.27pp to US CPI a month "
               "later. The 40% rise in average Brent predicts about 1.1pp; actual CPI rose 1.0pp, from 2.7% to 3.7%.</p></li>"
               "<li><p><b>Central banks hiked together.</b> The Fed (twice, to 4.00-4.25%), the ECB (to 2.50%) and the BoJ (to 1.25%) "
               "all tightened. The Fed's dots show two more hikes in 2027. Turkey cut 200bp against the tide.</p></li>"
-              "<li><p><b>The dollar is not dead.</b> After falling 9% in 2025 our dollar index rose 6.1% in 2026 and about 9% from its "
+              "<li><p><b>The dollar recovered.</b> After falling 9% in 2025 our dollar index rose 6.1% in 2026 and about 9% from its "
               "January low. De-dollarisation is real in reserves but slow: 56.7% dollar share in Q2 2026.</p></li>"
-              "<li><p><b>US stocks are priced for very little.</b> CAPE at 38.3 is in the 98th percentile since 1881. Our regression "
+              "<li><p><b>US equity valuations imply low long-term returns.</b> CAPE at 38.3 is in the 98th percentile since 1881. Our regression "
               "points to about 0.8% a year real over the next decade, and the excess CAPE yield is just 0.9pp.</p></li>"
               "</ol>"),
              ("box", "Where we differ from the consensus", [
@@ -59,15 +59,15 @@ FRONT = [
                  "<b>Bonds over stocks</b> on a 10-year view for the first time in our framework (5.0% vs 3.3% expected return).",
                  "<b>Turkey</b>: inflation ends 2027 near 23%, above the 21% target, but the lira path holds and real rates stay positive.",
              ], "orange"),
-             ("box", "One-line view for 2027", [
-                 "Sticky inflation that fades through the year (50%), with a meaningful stagflation tail (30%). Bonds offer the best risk-adjusted return in 15 years; equity returns depend on earnings, not multiples; gold has a floor but no rocket; Turkey is a bet on January's inflation print.",
+             ("box", "Our 2027 view in brief", [
+                 "Base case (50%): inflation stays sticky early in the year and then eases. Bear case (30%): stagflation. Bonds offer their best risk-adjusted return in 15 years, equity returns depend on earnings growth, gold has support from central banks, and for Turkey the January inflation print is the key test.",
              ]),
          ]),
     dict(tag="Executive summary",
-         title="Ten things we learned in 2026 (continued)",
+         title="Ten takeaways from 2026 (continued)",
          blocks=[
              ("html", "<ol start='6' style='padding-left:5mm;margin:0'>"
-              "<li><p><b>The AI trade got asked for receipts.</b> Hyperscaler capex jumps 77% to about $725bn. November brought "
+              "<li><p><b>AI stocks came under pressure.</b> Hyperscaler capex jumps 77% to about $725bn. November brought "
               "Nvidia's CEO exit, the largest IPO ever (Anthropic, $81.3bn) and an 11.6% S&P 500 correction. History says the 12 months "
               "after a 10% drawdown are a coin flip (median +0.9%).</p></li>"
               "<li><p><b>Gold had its deepest early unwind of the three great peaks.</b> Down 35% from the January record at the "
@@ -76,7 +76,7 @@ FRONT = [
               "<li><p><b>Turkey's disinflation stalled at 30%.</b> CPI was 30.9% in December 2025 and 30.1% in November 2026. TCMB "
               "raised its year-end forecast four times, from 15-21% to 29.5%. Three-month momentum is down to 24.5%, which is the "
               "hopeful part.</p></li>"
-              "<li><p><b>The lira path held, and carry paid.</b> USD/TRY rose 19% but the lira gained about 5% in real terms. Lira "
+              "<li><p><b>The lira stayed on its managed path, and carry paid.</b> USD/TRY rose 19% but the lira gained about 5% in real terms. Lira "
               "cash at the policy rate returned 18.3% in dollars with no losing month. The price was $78bn of reserves from the "
               "January peak and net reserves ex-swaps near zero.</p></li>"
               "<li><p><b>Turkish equities had a terrible real year.</b> BIST 100 was down 4.3% in lira, 19.7% in dollars and 25.8% "

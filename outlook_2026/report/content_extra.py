@@ -5,7 +5,7 @@ GLOBAL_AFTER = {
     # inserted after the page whose toc matches the key
     "S&P 500: the year it turned": dict(
         tag="Equities · Earnings", toc="Earnings vs the multiple",
-        title="Earnings grew 25%. The market paid less for them.",
+        title="Earnings rose 25% while the P/E multiple fell",
         dek="Trailing S&P 500 earnings rose about 25% between December 2025 and September 2026. Prices rose 12%. The trailing P/E fell from 29 to 26.",
         blocks=[
             ("img", "g_earnings_price"),
@@ -14,21 +14,21 @@ GLOBAL_AFTER = {
                 "reported earnings went from about 236 at the end of 2025 to 296 by September 2026, a 25% jump. The monthly average "
                 "price of the index rose 12% over the same window. The difference shows up as multiple compression: the trailing P/E "
                 "fell from about 29.1 in January to 26.0 in September.",
-                "In other words, 2026 was not a year where investors fell out of love with US companies. Profits were excellent, "
+                "So investors did not turn against US companies in 2026. Profits were very strong, "
                 "helped by AI spending flowing through to chipmakers, cloud providers and the industrial supply chain. What changed "
                 "was the price of money. With real yields up and the Fed hiking, the market demanded a bigger discount on those "
                 "profits.",
                 "That is actually a healthier setup for 2027 than the one at the start of 2026. A market that de-rates while earnings "
-                "grow is digesting its gains rather than building a bubble. The catch is that earnings growth this strong rarely "
+                "grow is digesting its gains rather than building a bubble. However, earnings growth this strong rarely "
                 "repeats, and much of it came from the same AI capex that now has to prove itself.",
             ]),
-            ("box", "Key number", [
+            ("box", "Sensitivity", [
                 "Trailing P/E down about 3 points in nine months while EPS grew 25%. If 2027 earnings grow 10% and the multiple holds, the index rises about 10%. If the multiple falls another 3 points, it goes nowhere.",
             ]),
         ]),
     "Excess CAPE yield": dict(
         tag="Equities · Inflation regimes", toc="Returns by inflation regime",
-        title="Above 4% inflation, the equity math gets much worse",
+        title="Equity returns are weaker when inflation is above 4%",
         dek="We sorted every month since 1900 by the inflation rate at the time and looked at the S&P 500's real return over the next year.",
         blocks=[
             ("img", "g_infl_regimes"),
@@ -38,18 +38,18 @@ GLOBAL_AFTER = {
             ], ["Starting US CPI", "Median real 12m return", "Months", "% positive"],
                 num=("Median real 12m return", "Months", "% positive"))),
             ("cols", [
-                "The pattern is steady: the higher inflation is when you buy, the lower your real return over the next year, and the "
+                "The higher inflation is when you buy, the lower your real return over the next year tends to be, and the "
                 "less reliable it becomes. Below 3% inflation, stocks delivered a positive real return in the next 12 months more than "
                 "three-quarters of the time. Above 4%, it is close to a coin flip.",
                 "US CPI is 3.7% today, right at the boundary. Direction matters as much as level. Within the 3-4.5% band, when "
                 "inflation had been rising over the previous six months the median next-year real return was 5.2%. When it had been "
-                "falling, it was 13.6%. That is the single best argument for our base case: if oil base effects push inflation down "
+                "falling, it was 13.6%. This supports our base case: if oil base effects push inflation down "
                 "through 2027, history says the equity backdrop improves noticeably.",
             ]),
         ]),
     "Returns by inflation regime": dict(
         tag="Multi-asset · Correlation", toc="Stocks and bonds: the hedge that broke",
-        title="When inflation runs hot, bonds stop hedging stocks",
+        title="High inflation weakens the stock-bond hedge",
         dek="For twenty years a balanced portfolio worked because bonds rose when stocks fell. That relationship depends on inflation staying low.",
         blocks=[
             ("img", "g_stock_bond_corr"),
@@ -57,7 +57,7 @@ GLOBAL_AFTER = {
                 "We computed a rolling 36-month correlation between monthly S&P 500 total returns and an approximate 10-year Treasury "
                 "return (yield income plus price change, assuming eight years of duration), going back to 1950. Shaded periods are "
                 "when US CPI was above 3%.",
-                "The picture is clear. In the inflationary 1970s and 1980s the correlation averaged about +0.3: stocks and bonds fell "
+                "In the inflationary 1970s and 1980s the correlation averaged about +0.3: stocks and bonds fell "
                 "together. From 2000 to 2020, with inflation low and stable, it averaged -0.28, which is why 60/40 portfolios had such a "
                 "good run. After the 2022 inflation shock it flipped positive again, peaking near +0.57 in 2024, and stayed slightly "
                 "positive through most of 2026.",
@@ -72,7 +72,7 @@ GLOBAL_AFTER = {
         ]),
     "Central banks kept buying": dict(
         tag="Commodities · Relative value", toc="Gold/oil and Brent/WTI",
-        title="Two ratios that tell the 2026 story",
+        title="Gold/oil and Brent/WTI in 2026",
         dek="Gold priced in barrels of oil halved from its record. And the gap between Brent and WTI showed exactly where the war hurt.",
         blocks=[
             ("img", "g_gold_oil"),
@@ -123,7 +123,7 @@ GLOBAL_EXTRA_IMG = {"10-year return assumptions": "g_ltcma"}
 TURKEY_AFTER = {
     "Real and dollar returns": dict(
         tag="Türkiye · Savers", toc="A Turkish saver's 2026",
-        title="What actually protected a Turkish saver in 2026?",
+        title="Real returns for Turkish savers in 2026",
         dek="We compared the five things most Turkish households actually hold. Only one beat inflation.",
         blocks=[
             ("img", "t_saver_menu"),
@@ -132,14 +132,14 @@ TURKEY_AFTER = {
                 ["Gram gold", "+1.1%", "-21.6%"], ["BIST 100", "-4.3%", "-25.8%"],
             ], ["Asset (in TL)", "Nominal", "Real (vs 28.9% CPI)"], num=("Nominal", "Real (vs 28.9% CPI)"))),
             ("cols", [
-                "This is the year Turkish savers' instincts were wrong. The traditional hedges, dollars, euros and gold, all lost "
+                "In 2026 the usual hedges for Turkish savers did not work. Dollars, euros and gold all lost "
                 "money after inflation. Gold was the worst of the three: gram gold in TL barely moved, because the 12% fall in the "
                 "dollar gold price almost exactly offset the 19% rise in USD/TRY. Real loss: about 22%.",
-                "The winner was the boring option. Lira cash compounding at the policy rate (we use the policy rate, compounded and "
+                "The best result came from the simplest option. Lira cash compounding at the policy rate (we use the policy rate, compounded and "
                 "before withholding tax, as a proxy for deposit and money market returns) earned about 42% nominal and 10% real. "
-                "That is the programme working as designed: high real rates plus a slow lira make local currency savings the best "
-                "choice. It is also why the September money market fund crisis hurt so much; it hit the one product that was "
-                "actually working for households.",
+                "This is how the programme is meant to work: high real rates plus a slowly weakening lira make local currency savings the best "
+                "choice. It also explains why the September money market fund crisis did so much damage, since it hit the main product that was "
+                "delivering for households.",
             ]),
         ]),
 }
@@ -152,7 +152,7 @@ TURKEY_EXTRA_BLOCKS = {
         ["TCMB interim target", "16%", "Raised to 24%"],
     ], ["What the street expected", "Start of 2026", "Reality"])),
     "What we're watching in Turkey": ("box", "How we would think about Turkish assets (not advice)", [
-        "TL rates: a 37% 10-year yield is attractive if you believe CPI falls toward 23%. It is the cleanest way to express the base case.",
+        "TL rates: a 37% 10-year yield is attractive if you believe CPI falls toward 23%, which is our base case.",
         "TL cash and short bills remain the low-risk default while real rates stay positive.",
         "BIST: wait for January's CPI print and the first TCMB cut; banks are the most rate-sensitive way in.",
         "Hedge: keep part of savings in hard currency as insurance against the bear case, accepting the cost in a good year.",
