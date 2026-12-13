@@ -34,8 +34,8 @@ FRONT = [
     {"raw": toc},
     dict(tag="Executive summary", toc="Executive summary",
          title="Ten things we learned in 2026",
-         dek="Every number here is computed in the Python library that comes with this report, or taken from an official or "
-             "primary source listed in the appendix. Nothing is from memory.",
+         dek="Every figure below was either calculated in our own Python code or taken from an official source "
+             "listed in the appendix. If it can't be checked, it isn't in here.",
          blocks=[
              ("kpis", [("3.7%", "US CPI, Nov 2026 (2.7% in Dec 2025)", "o"),
                        ("4.25%", "Fed funds upper bound after two hikes", ""),
